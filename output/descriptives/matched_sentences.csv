@@ -1,0 +1,12 @@
+set,group,sentences,different_texts,units,templates,mean_words
+A,comparison,736,736,46,16,13.9
+A,female,736,736,46,16,13.9
+A,male,736,736,46,16,13.9
+B,comparison,400,400,25,16,11.0
+B,female,400,400,25,16,11.0
+B,male,400,400,25,16,11.0
+C,female,416,416,13,4,10.1
+C,male,416,416,13,4,10.3
+D,female,128,128,4,4,11.2
+D,male,128,128,4,4,11.0
+E,female,96,96,6,16,15.5

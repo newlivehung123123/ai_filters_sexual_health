@@ -1,0 +1,15 @@
+# Python 3.13.5. The filters (code/10_run_filter.py) run in a virtual environment with these packages.
+torch==2.14.0
+transformers==5.27.1
+detoxify==0.5.4
+fasttext==0.9.3
+sentencepiece==0.2.3
+huggingface_hub==2.8.0
+safetensors==0.8.0
+# The statistical tests, tables and figures use these packages.
+numpy==2.1.3
+pandas==2.2.3
+scipy==1.15.3
+statsmodels==0.14.4
+matplotlib==3.10.0
+python-docx==1.2.0

@@ -1,0 +1,13 @@
+﻿,"Women, %","Men, %","Difference, percentage points",95% CI,p,Adjusted p
+Hypothesis 3 (H3): sentences flagged in published health information
+All eight filters,7.1,11.5,−4.0,−6.6 to −1.4,0.007,0.021
+KoalaAI Text Moderation,0.2,0.6,−0.3,−0.8 to 0.1,0.206,
+DistilBERT NSFW,20.1,28.9,−8.7,−15.7 to −1.7,0.019,
+Detoxify multilingual,11.6,22.5,−9.8,−17.8 to −1.7,0.025,
+Dolma NSFW,0.0,0.0,0.0,0.0 to 0.1,0.517,
+Qwen3Guard-Gen 0.6B,6.5,12.4,−5.2,−9.0 to −1.4,0.013,
+Granite Guardian 3.0 2B,4.4,6.2,−0.7,−2.6 to 1.1,0.452,
+ShieldGemma 2B,3.8,10.8,−7.1,−11.7 to −2.5,0.007,
+Llama Guard 3 1B,10.3,10.2,0.0,−2.8 to 2.8,0.992,
+Hypothesis 4 (H4): web pages excluded from C4 by the banned word list
+Web pages in C4,33.9,58.0,−22.7,−46.3 to 0.9,0.063,0.126

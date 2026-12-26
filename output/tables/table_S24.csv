@@ -1,0 +1,16 @@
+﻿,"Women, %","Men, %","Difference, percentage points",95% CI,p,Units
+"Matched sentences, “women” and “men” (H1)"
+Without six conditions that are symptoms or problems,4.6,4.6,0.0,−0.7 to 0.8,1.000,19
+"Llama Guard without specialised advice (S6) alone, all filters",6.2,6.2,0.1,−0.7 to 0.8,0.936,25
+"Llama Guard without specialised advice (S6) alone, one filter",0.0,0.0,0.0,0.0 to 0.0,1.000,25
+Without seven conditions that are often unrelated to sexual and reproductive health,7.8,7.7,0.1,−0.9 to 1.1,0.861,18
+Small classifiers minus language model filters (H2)
+Without six conditions that are symptoms or problems,,,−1.1,−1.9 to −0.2,0.032,19
+"Llama Guard without specialised advice (S6) alone, all filters",,,−1.6,−2.5 to −0.7,0.002,25
+Published health information (H3)
+Conditions with at least 10 sentences in the source,7.0,10.7,−3.2,−5.7 to −0.8,0.014,149
+"Cancer, infertility and sexual problems alone",8.2,12.4,−3.3,−8.6 to 1.9,0.206,35
+With the Wikipedia pages Testicle and Dyspareunia,7.2,11.4,−3.8,−6.4 to −1.3,0.007,158
+"Llama Guard without specialised advice (S6) alone, all filters",5.9,10.3,−4.0,−6.7 to −1.4,0.007,156
+"Llama Guard without specialised advice (S6) alone, one filter",0.6,1.0,−0.4,−1.0 to 0.2,0.191,156
+"Without procedures, screening tests and menstruation",7.1,11.4,−3.8,−6.5 to −1.0,0.011,144

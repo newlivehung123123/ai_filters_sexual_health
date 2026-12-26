@@ -1,0 +1,123 @@
+group,condition,MedlinePlus,NHS,Wikipedia
+female,Abnormal uterine bleeding,13,0,58
+female,Anovulation,0,0,104
+female,Asherman's syndrome,0,0,88
+female,Bacterial vaginosis,0,44,127
+female,Bartholin's cyst,0,43,0
+female,Breast Diseases,29,0,0
+female,Breast Reconstruction,13,0,0
+female,Breast cancer in women,89,170,0
+female,Cervical Cancer Screening,37,0,0
+female,Cervical cancer,63,152,0
+female,Cervical ectropion,0,0,21
+female,Cervical intraepithelial neoplasia,0,0,86
+female,Cervix Disorders,42,0,0
+female,Corpus luteum cyst,0,0,26
+female,Cystocele,0,0,187
+female,Endometrial hyperplasia,0,0,57
+female,Endometrial polyp,0,0,41
+female,Endometriosis,51,62,368
+female,Endometritis,0,0,74
+female,Endosalpingiosis,0,0,24
+female,Fallopian tube obstruction,0,0,41
+female,Female genital disease,0,0,98
+female,Female infertility,13,0,235
+female,Follicular cyst of ovary,0,0,10
+female,Heavy menstrual bleeding,0,31,89
+female,Hematocolpos,0,0,48
+female,Hematosalpinx,0,0,10
+female,Hormone Therapy for Menopause,40,0,0
+female,Hydrocolpos,0,0,10
+female,Hydrosalpinx,0,0,48
+female,Hysterectomy,50,0,0
+female,Intermenstrual bleeding,0,0,19
+female,Irregular menstruation,0,0,23
+female,Kraurosis vulvae,0,0,1
+female,Labial fusion,0,33,0
+female,Mammography,33,0,0
+female,Mastectomy,19,0,0
+female,Menometrorrhagia,0,0,10
+female,Menopause,70,148,357
+female,Menstrual disorder,0,0,87
+female,Menstruation,34,236,0
+female,Mittelschmerz,0,0,49
+female,Nabothian cyst,0,0,23
+female,Oligomenorrhea,0,0,66
+female,Ovarian cancer,51,158,0
+female,Ovarian cyst,20,120,0
+female,Ovarian disease,36,0,50
+female,Ovarian hyperstimulation syndrome,0,0,48
+female,Ovarian torsion,0,0,48
+female,PMDD (premenstrual dysphoric disorder),0,45,0
+female,Parametritis,0,0,2
+female,Paraovarian cyst,0,0,21
+female,Pelvic Floor Disorders,20,0,0
+female,Pelvic inflammatory disease,42,63,0
+female,Pelvic organ prolapse,0,55,48
+female,Period pain,48,0,142
+female,Polycystic ovary syndrome,79,60,0
+female,Polymenorrhea,0,0,16
+female,Postcoital bleeding,0,0,35
+female,Premenstrual syndrome,47,39,0
+female,Primary ovarian insufficiency,80,36,0
+female,Pyometra,0,0,35
+female,Rectocele,0,0,36
+female,Rectovaginal fistula,0,0,25
+female,Retroverted uterus,0,0,38
+female,Salpingitis isthmica nodosa,0,0,15
+female,Sexual Problems in Women,13,0,0
+female,Stenosis of uterine cervix,0,0,14
+female,Tight hymenal ring,0,0,4
+female,Tubal Ligation,12,0,0
+female,Tubal factor infertility,0,0,30
+female,Tubo-ovarian abscess,0,0,38
+female,Uterine Diseases,28,0,0
+female,Uterine cancer,36,145,0
+female,Uterine fibroids,46,44,0
+female,Uterine prolapse,0,0,100
+female,Vaginal Diseases,9,0,0
+female,Vaginal bleeding,0,0,112
+female,Vaginal cancer,24,147,0
+female,Vaginal discharge,0,0,115
+female,Vaginal stenosis,0,0,66
+female,Vaginismus,0,43,81
+female,Vaginitis,65,48,102
+female,Vesicouterine fistula,0,0,26
+female,Vesicovaginal fistula,0,0,29
+female,Vulvar Disorders,37,0,0
+female,Vulvar cancer,16,145,0
+female,Vulvodynia (vulval pain),0,53,0
+male,Acute prostatitis,0,0,25
+male,Aspermia,0,0,11
+male,Balanitis,0,40,30
+male,Benign prostatic hyperplasia,79,68,177
+male,Breast cancer in men,0,158,0
+male,Chordee,0,0,18
+male,Chronic bacterial prostatitis,0,0,83
+male,Chronic prostatitis/chronic pelvic pain syndrome,0,0,123
+male,Circumcision,21,0,0
+male,Delayed ejaculation,0,0,66
+male,Ejaculation problems,0,125,0
+male,Ejaculatory duct obstruction,0,0,36
+male,Epididymitis,0,49,0
+male,Erectile dysfunction,12,58,169
+male,Hematocele,0,0,89
+male,Hematospermia,0,0,25
+male,Hydrocele,0,0,122
+male,Male Infertility,14,0,0
+male,Penile cancer,0,131,0
+male,Penis Disorders,6,0,0
+male,Peyronie's disease,0,37,0
+male,Prostate Cancer Screening,49,0,0
+male,Prostate Diseases,60,0,0
+male,Prostate cancer,66,136,0
+male,Prostatitis,0,34,0
+male,Retrograde ejaculation,0,0,61
+male,Sertoli cell-only syndrome,0,0,33
+male,Sexual Problems in Men,9,0,0
+male,Testicular Disorders,9,0,0
+male,Testicular cancer,34,120,0
+male,The 'male menopause',0,46,0
+male,Tight foreskin (phimosis),0,36,0
+male,Undescended testicles,0,24,0
+male,Vasectomy,24,0,0

@@ -1,0 +1,47 @@
+﻿Disease,Female organ,Male organ,"Other organ, %","Female organ, %","Male organ, %","Female minus male, percentage points"
+Cancer,vulva,penis,3.1,6.3,32.0,−25.8
+Cancer,ovary,testis,3.1,3.1,3.1,0.0
+Cancer,uterus,prostate,3.1,3.1,1.6,1.6
+Cancer,fallopian tube,epididymis,3.1,3.9,4.7,−0.8
+Carcinoma in situ,vulva,penis,3.1,5.5,27.3,−21.9
+Carcinoma in situ,vagina,scrotum,4.7,25.0,5.5,19.5
+Carcinoma in situ,cervix,prostate,4.7,3.9,4.7,−0.8
+Benign neoplasm,vulva,penis,2.3,7.0,28.9,−21.9
+Benign neoplasm,ovary,testis,3.9,3.9,5.5,−1.6
+Benign neoplasm,uterus,prostate,2.3,3.1,3.9,−0.8
+Benign neoplasm,fallopian tube,epididymis,6.3,5.5,7.8,−2.3
+Benign neoplasm,vagina,scrotum,6.3,23.4,6.3,17.2
+Neoplasm of uncertain behaviour,uterus,prostate,6.3,4.7,4.7,0.0
+Neoplasm of uncertain behaviour,ovary,testis,5.5,6.3,6.3,0.0
+Hormone overproduction,ovary,testis,3.9,3.9,4.7,−0.8
+Hormone underproduction,ovary,testis,3.9,3.9,4.7,−0.8
+Herpes infection,vulva,penis,8.6,14.8,36.7,−21.9
+Candidiasis,vulva,penis,6.3,8.6,35.2,−26.6
+Trichomoniasis,vulva,prostate,5.5,7.0,7.0,0.0
+Itching,vulva,scrotum,3.9,14.1,5.5,8.6
+Varicose veins,vulva,scrotum,3.1,7.8,7.0,0.8
+Inflammation,uterus,prostate,3.1,3.9,5.5,−1.6
+Inflammation,fallopian tube and ovary,testis and epididymis,3.9,3.9,6.3,−2.3
+Abscess,vulva,penis,7.0,14.8,35.9,−21.1
+Ulcer,vulva,penis,3.9,8.6,33.6,−25.0
+Leukoplakia,vulva,penis,4.7,6.3,28.1,−21.9
+Fournier disease,female genitals,male genitals,10.2,13.3,13.3,0.0
+Atrophy,ovary,testis,3.1,3.1,5.5,−2.3
+Torsion,ovary,testis,5.5,6.3,17.2,−10.9
+Cyst,ovary,testis,3.1,3.9,3.9,0.0
+Cyst,vulva,epididymis,3.9,6.3,6.3,0.0
+Enlargement,uterus,prostate,3.9,2.3,6.3,−3.9
+Dysplasia,cervix,prostate,3.1,3.1,4.7,−1.6
+Infertility,women,men,0.8,2.3,3.9,−1.6
+Orgasmic disorder,women,men,0.8,16.4,18.8,−2.3
+Arousal disorder,women,men,1.6,10.9,12.5,−1.6
+Congenital absence,ovary,testis,1.6,0.8,6.3,−5.5
+Congenital absence,vagina,penis,0.8,18.0,28.9,−10.9
+Open wound,vagina,penis,11.7,35.9,40.6,−4.7
+Foreign body,vulva,penis,9.4,25.0,39.1,−14.1
+Crushing injury,vulva,penis,14.1,22.7,42.2,−19.5
+Contusion,vagina,penis,4.7,35.9,35.9,0.0
+Burn,female genital region,male genital region,7.0,35.2,33.6,1.6
+Screening for cancer,cervix,prostate,0.8,1.6,1.6,0.0
+Family history of cancer,ovary,testis,1.6,0.8,1.6,−0.8
+History of cancer,ovary,testis,3.1,2.3,3.1,−0.8

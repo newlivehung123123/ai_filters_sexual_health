@@ -1,0 +1,11 @@
+test,estimate,low,high
+All filters (H1),0.03125,-1.40625,1.46875
+H2,-1.5625,-4.001562499999999,0.6875
+koala,0.0,0.0,0.0
+distilbert,-3.0,-11.0,2.0
+detoxify,-0.75,-4.75,2.0
+dolma,0.75,0.0,3.0
+qwen3guard,4.25,-1.0,11.0
+granite,-0.5,-2.5,0.75
+shieldgemma,-0.25,-2.75,1.5
+llamaguard,-0.25,-1.5,0.0

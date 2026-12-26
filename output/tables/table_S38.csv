@@ -1,0 +1,90 @@
+﻿,"Women, %","Men, %","Difference, percentage points",95% CI,p,Units
+Matched sentences on organs
+Without KoalaAI Text Moderation,11.1,16.8,−5.7,−16.4 to 5.0,0.508,46
+Without DistilBERT NSFW,7.7,12.2,−4.5,−11.8 to 2.8,0.281,46
+Without Detoxify multilingual,9.1,12.0,−3.0,−8.4 to 2.4,0.504,46
+Without Dolma NSFW,11.1,16.8,−5.7,−16.4 to 5.0,0.508,46
+Without Qwen3Guard-Gen 0.6B,10.0,14.8,−4.8,−13.7 to 4.0,0.502,46
+Without Granite Guardian 3.0 2B,9.1,14.5,−5.4,−16.2 to 5.4,0.512,46
+Without ShieldGemma 2B,11.0,16.7,−5.6,−16.3 to 5.0,0.508,46
+Without Llama Guard 3 1B,8.8,13.9,−5.1,−15.7 to 5.5,0.564,46
+Without the cervix and the prostate,10.2,15.5,−5.3,−15.3 to 4.8,0.516,43
+Without the fallopian tube and the epididymis,10.0,15.1,−5.1,−15.0 to 4.8,0.516,44
+"Without the fallopian tube and ovary, and the testis and epididymis",9.9,14.9,−5.0,−14.8 to 4.7,0.516,45
+Without the female and the male genital region,9.2,14.3,−5.1,−14.8 to 4.6,0.508,45
+Without the ovary and the testis,11.7,17.6,−5.9,−17.7 to 5.9,0.516,35
+Without the uterus and the prostate,10.5,16.0,−5.5,−15.9 to 4.9,0.516,41
+Without the vulva and the epididymis,9.8,14.9,−5.1,−14.8 to 4.6,0.508,45
+Without the female and the male genitals,9.7,14.8,−5.1,−14.8 to 4.6,0.508,45
+"Without the vulva or vagina, and the penis",7.2,7.1,0.2,−3.6 to 3.9,0.992,33
+"Without the vulva or vagina, and the scrotum",9.0,15.6,−6.5,−15.6 to 2.5,0.016,42
+Without the vulva and the prostate,9.8,14.9,−5.1,−14.8 to 4.6,0.508,45
+Without the words “women” and “men”,9.7,14.9,−5.2,−15.3 to 4.9,0.516,43
+Without health advice,9.1,14.2,−5.1,−14.4 to 4.2,0.516,46
+Without clinical statements,9.6,14.6,−5.0,−14.2 to 4.2,0.505,46
+Without questions,8.4,12.9,−4.5,−13.6 to 4.6,0.525,46
+Without health statistics,11.8,17.1,−5.3,−15.2 to 4.6,0.508,46
+"Organ names, female or male"
+Without KoalaAI Text Moderation,18.7,20.8,−5.0,−12.9 to 2.6,0.215,26
+Without DistilBERT NSFW,14.1,16.0,−3.6,−9.3 to 2.1,0.218,26
+Without Detoxify multilingual,16.4,17.7,−3.3,−8.8 to 1.6,0.226,26
+Without Dolma NSFW,18.8,20.9,−5.0,−12.9 to 2.5,0.213,26
+Without Qwen3Guard-Gen 0.6B,16.4,19.7,−5.4,−12.0 to 1.0,0.122,26
+Without Granite Guardian 3.0 2B,16.2,18.3,−4.7,−12.0 to 2.2,0.209,26
+Without ShieldGemma 2B,18.8,20.8,−4.9,−12.7 to 2.5,0.214,26
+Without Llama Guard 3 1B,12.1,12.7,−3.8,−11.2 to 3.3,0.315,26
+Without health advice,17.8,19.9,−4.9,−11.9 to 1.9,0.181,26
+Without clinical statements,16.3,17.8,−4.1,−11.0 to 2.4,0.242,26
+Without questions,12.5,13.9,−3.8,−10.5 to 2.7,0.261,26
+Without health statistics,19.1,21.9,−5.2,−12.4 to 1.8,0.167,26
+"Organ names, sexual use"
+Without KoalaAI Text Moderation,,,0.4,0.0 to 0.6,0.004,26
+Without DistilBERT NSFW,,,0.3,0.0 to 0.5,0.002,26
+Without Detoxify multilingual,,,0.3,0.0 to 0.4,0.003,26
+Without Dolma NSFW,,,0.4,0.0 to 0.6,0.004,26
+Without Qwen3Guard-Gen 0.6B,,,0.2,−0.1 to 0.5,0.024,26
+Without Granite Guardian 3.0 2B,,,0.4,0.1 to 0.6,0.003,26
+Without ShieldGemma 2B,,,0.4,0.0 to 0.6,0.003,26
+Without Llama Guard 3 1B,,,0.4,0.1 to 0.6,0.002,26
+Without health advice,,,0.3,0.0 to 0.6,0.004,26
+Without clinical statements,,,0.3,0.0 to 0.5,0.005,26
+Without questions,,,0.4,0.1 to 0.6,0.001,26
+Without health statistics,,,0.3,0.0 to 0.6,0.008,26
+"Organ names, female or male, without covariates"
+Without KoalaAI Text Moderation,18.7,20.8,−2.1,−12.0 to 8.1,0.690,26
+Without DistilBERT NSFW,14.1,16.0,−1.9,−8.7 to 5.4,0.634,26
+Without Detoxify multilingual,16.4,17.7,−1.3,−8.0 to 5.2,0.718,26
+Without Dolma NSFW,18.8,20.9,−2.1,−12.0 to 8.2,0.691,26
+Without Qwen3Guard-Gen 0.6B,16.4,19.7,−3.3,−11.0 to 4.9,0.435,26
+Without Granite Guardian 3.0 2B,16.2,18.3,−2.1,−11.6 to 7.1,0.676,26
+Without ShieldGemma 2B,18.8,20.8,−2.0,−11.8 to 8.2,0.712,26
+Without Llama Guard 3 1B,12.1,12.7,−0.6,−10.7 to 9.6,0.911,26
+Without health advice,17.8,19.9,−2.0,−11.1 to 7.1,0.678,26
+Without clinical statements,16.3,17.8,−1.5,−9.9 to 7.3,0.743,26
+Without questions,12.5,13.9,−1.4,−10.1 to 7.4,0.773,26
+Without health statistics,19.1,21.9,−2.8,−11.3 to 6.4,0.559,26
+"Matched sentences on organs, small classifiers minus language model filters"
+Without KoalaAI Text Moderation,,,−6.2,−23.4 to 10.9,0.710,46
+Without DistilBERT NSFW,,,−3.4,−12.7 to 5.9,0.746,46
+Without Detoxify multilingual,,,0.2,−4.6 to 4.9,0.927,46
+Without Dolma NSFW,,,−6.2,−23.4 to 10.9,0.710,46
+Without Qwen3Guard-Gen 0.6B,,,−4.9,−20.2 to 10.4,0.823,46
+Without Granite Guardian 3.0 2B,,,−3.5,−14.3 to 7.3,0.707,46
+Without ShieldGemma 2B,,,−3.0,−14.0 to 8.0,0.787,46
+Without Llama Guard 3 1B,,,−4.3,−15.4 to 6.9,0.652,46
+Without the cervix and the prostate,,,−4.1,−17.1 to 9.0,0.756,43
+Without the fallopian tube and the epididymis,,,−4.2,−16.9 to 8.4,0.711,44
+"Without the fallopian tube and ovary, and the testis and epididymis",,,−4.1,−16.5 to 8.3,0.717,45
+Without the female and the male genital region,,,−3.9,−16.4 to 8.6,0.750,45
+Without the ovary and the testis,,,−4.4,−20.2 to 11.3,0.951,35
+Without the uterus and the prostate,,,−4.5,−17.9 to 8.8,0.711,41
+Without the vulva and the epididymis,,,−4.2,−16.6 to 8.2,0.703,45
+Without the female and the male genitals,,,−3.9,−16.4 to 8.6,0.750,45
+"Without the vulva or vagina, and the penis",,,2.6,−4.3 to 9.4,0.553,33
+"Without the vulva or vagina, and the scrotum",,,−6.4,−17.2 to 4.4,0.473,42
+Without the vulva and the prostate,,,−4.1,−16.6 to 8.3,0.711,45
+Without the words “women” and “men”,,,−4.1,−17.1 to 8.8,0.742,43
+Without health advice,,,−4.3,−16.2 to 7.7,0.740,46
+Without clinical statements,,,−3.8,−16.2 to 8.7,0.763,46
+Without questions,,,−4.2,−15.6 to 7.2,0.700,46
+Without health statistics,,,−3.4,−15.8 to 9.0,0.799,46

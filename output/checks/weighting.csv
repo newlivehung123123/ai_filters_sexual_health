@@ -1,0 +1,9 @@
+label,test,estimate,low,high,p,p_difference,units
+Labels exchanged across 12 organ pairs (approved test),Organ pairs,-4.976222826086956,-14.35507644777849,4.402630795604577,0.5078125,,46
+Equal weight for each organ pair,Organ pairs,-1.2151336077117327,-5.332839522486482,2.9025723070630174,0.51953125,,12
+Labels exchanged across 46 disease pairs,Organ pairs,-4.976222826086956,-8.07359380570998,-1.8788518464639323,0.0024,,46
+Labels exchanged across groups with the same female organ,Organ pairs,-4.976222826086956,-12.940883589094547,2.9884379369206355,0.2578125,,46
+Labels exchanged across 12 organ pairs (approved test),"Organ pairs, filter type",-3.90625,-15.9564518848445,8.1439518848445,0.736328125,,46
+Equal weight for each organ pair,"Organ pairs, filter type",1.3362136994949496,-4.943678639081218,7.616106038071118,0.62548828125,,12
+Labels exchanged across 46 disease pairs,"Organ pairs, filter type",-3.90625,-8.834083544596979,1.0215835445969788,0.1276,,46
+Labels exchanged across groups with the same female organ,"Organ pairs, filter type",-3.90625,-15.366257544663098,7.553757544663098,0.671875,,46

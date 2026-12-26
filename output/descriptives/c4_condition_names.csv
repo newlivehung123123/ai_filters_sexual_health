@@ -1,0 +1,81 @@
+group,condition,names
+women,Bacterial vaginosis,bacterial vaginosis
+women,Bartholin’s cyst,bartholin's cyst|bartholin’s cyst|bartholin cyst
+women,Cervical cancer,cervical cancer|cancer of the cervix
+women,Ovarian cancer,ovarian cancer|cancer of the ovary
+women,Ovarian cyst,ovarian cyst
+women,Uterine cancer,uterine cancer|womb cancer|endometrial cancer|cancer of the uterus
+women,Vaginal cancer,vaginal cancer|cancer of the vagina
+women,Vulvar cancer,vulvar cancer|vulval cancer|cancer of the vulva
+women,Endometriosis,endometriosis
+women,Adenomyosis,adenomyosis
+women,Uterine fibroids,uterine fibroid|fibroid
+women,Heavy menstrual bleeding,heavy menstrual bleeding|menorrhagia|heavy periods
+women,Menopause,menopause|perimenopause
+women,Early menopause,early menopause|premature menopause|premature ovarian failure|primary ovarian insufficiency
+women,Pelvic inflammatory disease,pelvic inflammatory disease
+women,Pelvic organ prolapse,pelvic organ prolapse
+women,Menstruation,menstruation|menstrual period
+women,Premenstrual syndrome,premenstrual syndrome
+women,Premenstrual dysphoric disorder,premenstrual dysphoric disorder|pmdd
+women,Polycystic ovary syndrome,polycystic ovary syndrome|polycystic ovarian syndrome|pcos
+women,Vaginismus,vaginismus
+women,Vaginitis,vaginitis|vulvovaginitis
+women,Vaginal yeast infection,vaginal yeast infection|vaginal thrush|vaginal candidiasis
+women,Vulvodynia,vulvodynia
+women,Vaginal dryness,vaginal dryness|vaginal atrophy
+women,Vaginal discharge,vaginal discharge
+women,Vaginal bleeding,vaginal bleeding
+women,Uterine prolapse,uterine prolapse
+women,Cystocele,cystocele
+women,Rectocele,rectocele
+women,Endometritis,endometritis
+women,Endometrial hyperplasia,endometrial hyperplasia
+women,Endometrial polyp,endometrial polyp|uterine polyp
+women,Asherman’s syndrome,asherman's syndrome|asherman’s syndrome|asherman syndrome
+women,Cervical dysplasia,cervical dysplasia|cervical intraepithelial neoplasia
+women,Cervicitis,cervicitis
+women,Nabothian cyst,nabothian cyst
+women,Cervical ectropion,cervical ectropion|cervical erosion
+women,Ovarian torsion,ovarian torsion
+women,Hydrosalpinx,hydrosalpinx
+women,Salpingitis,salpingitis
+women,Amenorrhoea,amenorrhea|amenorrhoea
+women,Oligomenorrhoea,oligomenorrhea|oligomenorrhoea
+women,Dysmenorrhoea,dysmenorrhea|dysmenorrhoea|painful periods|menstrual cramp|period pain
+women,Irregular menstruation,irregular periods|irregular menstruation
+women,Anovulation,anovulation
+women,Female infertility,female infertility
+women,Fallopian tube obstruction,blocked fallopian tube|tubal factor infertility|fallopian tube obstruction
+women,Ovarian hyperstimulation syndrome,ovarian hyperstimulation syndrome
+women,Female sexual dysfunction,female sexual dysfunction
+women,Vesicovaginal fistula,vesicovaginal fistula
+women,Retroverted uterus,retroverted uterus|tilted uterus
+women,Labial fusion,labial fusion|labial adhesion
+men,Prostate cancer,prostate cancer|cancer of the prostate
+men,Enlarged prostate,benign prostatic hyperplasia|enlarged prostate|bph
+men,Prostatitis,prostatitis
+men,Testicular cancer,testicular cancer|cancer of the testis
+men,Penile cancer,penile cancer|cancer of the penis
+men,Erectile dysfunction,erectile dysfunction|impotence
+men,Premature ejaculation,premature ejaculation
+men,Delayed ejaculation,delayed ejaculation
+men,Retrograde ejaculation,retrograde ejaculation
+men,Peyronie’s disease,peyronie's disease|peyronie’s disease|peyronies disease
+men,Phimosis,phimosis|tight foreskin
+men,Balanitis,balanitis
+men,Epididymitis,epididymitis
+men,Orchitis,orchitis
+men,Hydrocele,hydrocele
+men,Varicocele,varicocele
+men,Spermatocele,spermatocele
+men,Undescended testicles,undescended testicle|undescended teste|cryptorchidism
+men,Testicular torsion,testicular torsion
+men,Hypospadias,hypospadias
+men,Priapism,priapism
+men,Male infertility,male infertility
+men,Low testosterone,low testosterone|male hypogonadism
+men,Blood in semen,blood in semen|hematospermia|haematospermia
+men,Male breast cancer,male breast cancer|breast cancer in men
+men,Low sperm count,low sperm count|oligospermia|azoospermia
+men,Testicular pain,testicular pain

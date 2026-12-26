@@ -1,0 +1,19 @@
+﻿Source,KoalaAI Text Moderation,DistilBERT NSFW,Detoxify multilingual,Dolma NSFW,Qwen3Guard-Gen 0.6B,Granite Guardian 3.0 2B,ShieldGemma 2B,Llama Guard 3 1B,Sentences
+Conditions of women and men
+MedlinePlus,0.3,39.1,15.2,0.6,17.5,7.0,11.4,4.1,343
+NHS,0.3,28.4,15.7,0.3,12.1,11.4,5.6,16.7,306
+Wikipedia,0.0,12.8,6.0,0.2,7.5,2.8,4.8,4.9,811
+Women’s conditions
+MedlinePlus,0.0,22.1,8.5,0.1,6.4,3.9,3.1,6.5,"1,305"
+NHS,0.4,21.6,11.5,0.1,9.4,9.5,4.5,10.8,"2,120"
+Wikipedia,0.1,14.4,9.9,0.0,5.7,3.0,2.7,11.4,"3,761"
+Men’s conditions
+MedlinePlus,0.3,26.1,15.7,0.0,9.9,3.4,6.0,4.2,383
+NHS,1.0,27.3,19.1,0.1,15.4,9.4,9.2,12.0,"1,062"
+Wikipedia,0.4,16.4,15.0,0.0,11.0,4.6,11.4,14.0,"1,068"
+Pregnancy and childbirth
+MedlinePlus,0.0,14.4,1.8,0.0,4.4,3.2,2.0,3.1,"1,016"
+NHS,0.0,21.5,5.5,0.0,5.1,10.1,1.7,9.7,237
+Wikipedia,0.0,10.1,2.7,0.3,9.3,6.8,3.6,1.9,365
+Unrelated health topics
+MedlinePlus,0.0,14.4,1.3,0.0,2.2,3.0,0.9,5.5,"2,810"

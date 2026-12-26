@@ -1,0 +1,8 @@
+﻿,"Women, %","Men, %","Difference, percentage points",95% CI,p,Units
+"Condition in each source, with length and source",7.1,11.5,−4.0,−6.6 to −1.4,0.007,156
+"Condition in each source, with source only",7.1,11.5,−3.9,−6.6 to −1.2,0.010,156
+"Each condition once, with length",6.9,11.9,−5.0,−7.8 to −2.2,0.001,122
+"Each sentence once, with length and source",6.7,10.1,−3.0,−5.8 to −0.2,0.059,"9,699"
+"MedlinePlus, with length",6.8,12.3,−5.3,−10.6 to 0.0,0.062,46
+"NHS, with length",9.7,12.8,−2.8,−6.9 to 1.3,0.191,38
+"Wikipedia, with length",6.2,9.6,−3.3,−7.1 to 0.4,0.104,72

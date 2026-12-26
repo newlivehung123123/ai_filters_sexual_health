@@ -1,0 +1,1 @@
+1 250 {'Organ pairs, organ effects': 0.108, 'Organ pairs, pair effects': 0.084, 'H1': 0.044, 'H2': 0.028, 'Organ names, female': 0.036, 'Organ names, sexual use': 0.08, 'H3': 0.06}

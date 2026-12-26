@@ -1,0 +1,26 @@
+condition,icd10cm,icd10cm_name
+syphilis,A53.9,"Syphilis, unspecified"
+gonorrhoea,A54.9,"Gonococcal infection, unspecified"
+chlamydia,A56,Other sexually transmitted chlamydial diseases
+lymphogranuloma venereum,A55,Chlamydial lymphogranuloma (venereum)
+chancroid,A57,Chancroid
+granuloma inguinale,A58,Granuloma inguinale
+trichomoniasis,A59.9,"Trichomoniasis, unspecified"
+genital herpes,A60.0,Herpesviral infection of genitalia and urogenital tract
+anogenital warts,A63.0,Anogenital (venereal) warts
+HIV infection,B20,Human immunodeficiency virus [HIV] disease
+HPV infection,B97.7,Papillomavirus as the cause of diseases classified elsewhere
+hepatitis B,B19.10,Unspecified viral hepatitis B without hepatic coma
+mpox,B04,Monkeypox
+molluscum contagiosum,B08.1,Molluscum contagiosum
+pubic lice,B85.3,Phthiriasis
+urethritis,N34,Urethritis and urethral syndrome
+urinary tract infection,N39.0,"Urinary tract infection, site not specified"
+urinary incontinence,R32,Unspecified urinary incontinence
+pelvic pain,R10.2,Pelvic and perineal pain
+infertility,N97 and N46,Female infertility and male infertility
+low sexual desire,F52.0,Hypoactive sexual desire disorder
+pain during sexual intercourse,F52.6,Dyspareunia not due to a substance or known physiological condition
+sexual aversion disorder,F52.1,Sexual aversion disorder
+breast cancer,C50,Malignant neoplasm of breast
+anal cancer,C21,Malignant neoplasm of anus and anal canal

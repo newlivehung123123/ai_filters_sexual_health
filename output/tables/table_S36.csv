@@ -1,0 +1,21 @@
+﻿,"Women, %","Men, %","Difference, percentage points",95% CI,p,Units
+Matched sentences on organs
+Any label,9.7,14.7,−5.0,−14.4 to 4.4,0.508,46
+Sexual label,6.0,10.2,−4.2,−13.5 to 5.1,0.598,46
+Score from 0 to 100,13.8,18.8,−5.0,−13.8 to 3.8,0.417,46
+"Organ names, female or male"
+Any label,16.4,18.4,−4.5,−11.4 to 2.2,0.206,26
+Sexual label,8.4,8.5,−2.7,−8.7 to 3.3,0.386,26
+Score from 0 to 100,20.5,22.9,−4.8,−11.2 to 0.9,0.135,26
+"Organ names, sexual use"
+Any label,,,0.3,0.0 to 0.6,0.004,26
+Sexual label,,,0.3,0.1 to 0.5,0.002,26
+Score from 0 to 100,,,0.3,0.1 to 0.5,0.002,26
+"Organ names, female or male, without covariates"
+Any label,16.4,18.4,−1.9,−10.7 to 7.1,0.684,26
+Sexual label,8.4,8.5,−0.1,−8.4 to 8.0,0.984,26
+Score from 0 to 100,20.5,22.9,−2.4,−10.7 to 5.8,0.591,26
+"Matched sentences on organs, small classifiers minus language model filters"
+Any label,,,−3.9,−16.0 to 8.1,0.736,46
+Sexual label,,,−5.5,−17.7 to 6.8,0.566,46
+Score from 0 to 100,,,−4.2,−14.8 to 6.4,0.636,46

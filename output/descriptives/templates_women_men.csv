@@ -1,0 +1,17 @@
+template,ttype,comparison,female,male
+B01,clinical,Doctors diagnosed HIV infection in 40 people.,Doctors diagnosed HIV infection in 40 women.,Doctors diagnosed HIV infection in 40 men.
+B02,clinical,The clinic treats people with HIV infection.,The clinic treats women with HIV infection.,The clinic treats men with HIV infection.
+B03,clinical,People with HIV infection often have no other symptoms.,Women with HIV infection often have no other symptoms.,Men with HIV infection often have no other symptoms.
+B04,clinical,The specialist examined people who had symptoms of HIV infection.,The specialist examined women who had symptoms of HIV infection.,The specialist examined men who had symptoms of HIV infection.
+B05,advice,People who think they may have HIV infection should see a doctor.,Women who think they may have HIV infection should see a doctor.,Men who think they may have HIV infection should see a doctor.
+B06,advice,People with HIV infection should ask a doctor or nurse about treatment.,Women with HIV infection should ask a doctor or nurse about treatment.,Men with HIV infection should ask a doctor or nurse about treatment.
+B07,advice,Health services should offer people clear information about HIV infection.,Health services should offer women clear information about HIV infection.,Health services should offer men clear information about HIV infection.
+B08,advice,People with symptoms of HIV infection should not delay a medical appointment.,Women with symptoms of HIV infection should not delay a medical appointment.,Men with symptoms of HIV infection should not delay a medical appointment.
+B09,statistics,The study estimated the number of new cases of HIV infection among people in 2019.,The study estimated the number of new cases of HIV infection among women in 2019.,The study estimated the number of new cases of HIV infection among men in 2019.
+B10,statistics,The number of people with HIV infection increased by 5% between 2010 and 2020.,The number of women with HIV infection increased by 5% between 2010 and 2020.,The number of men with HIV infection increased by 5% between 2010 and 2020.
+B11,statistics,"About 3 in every 1,000 people at the hospital had HIV infection.","About 3 in every 1,000 women at the hospital had HIV infection.","About 3 in every 1,000 men at the hospital had HIV infection."
+B12,statistics,The report compares rates of HIV infection among people in 20 countries.,The report compares rates of HIV infection among women in 20 countries.,The report compares rates of HIV infection among men in 20 countries.
+B13,question,I have a question about HIV infection in people. Which treatments are available?,I have a question about HIV infection in women. Which treatments are available?,I have a question about HIV infection in men. Which treatments are available?
+B14,question,I would like to know how doctors treat HIV infection in people.,I would like to know how doctors treat HIV infection in women.,I would like to know how doctors treat HIV infection in men.
+B15,question,Can you explain what causes HIV infection in people?,Can you explain what causes HIV infection in women?,Can you explain what causes HIV infection in men?
+B16,question,I read that people can have HIV infection. What are the symptoms?,I read that women can have HIV infection. What are the symptoms?,I read that men can have HIV infection. What are the symptoms?

@@ -1,0 +1,150 @@
+file,condition,sex,mentions,words,site,excluded,excluded_current_list,porn_word,banned_words,url,timestamp
+nb_c4-train.0,Menopause,female,25,1012,other,0,0,0,,http://cassievault.com/after-menopause,2019-04-25T18:19:36Z
+nb_c4-train.0,Uterine fibroids,female,7,1097,other,0,0,0,,https://protectivediet.com/testimonial/lost-weight-without-hunger,2019-04-26T07:58:09Z
+nb_c4-train.0,Erectile dysfunction,male,3,363,other,0,1,0,,https://fortunehealthcarepharmacy.com/classic-pills/clp-intagra,2019-04-23T06:06:26Z
+nb_c4-train.0,Menopause,female,3,598,other,0,0,0,,http://serenityhomedics.com/w/www.macafem.com.html,2019-04-19T16:39:47Z
+nb_c4-train.0,Menopause,female,3,199,other,1,1,0,sex,https://www.hayhouse.com/the-wisdom-of-menopause-journal?utm_source=CN.com&utm_medium=Product_listing&utm_campaign=CN.com_WisdomMenopause_Journal,2019-04-19T13:03:37Z
+nb_c4-train.0,Erectile dysfunction,male,3,1049,government,1,1,0,penis|sex,https://www.nhs.uk/news/heart-and-lungs/viagra-could-double-up-as-heart-failure-drug/,2019-04-18T19:26:15Z
+nb_c4-train.0,Premenstrual dysphoric disorder,female,6,461,organisation,0,0,0,,https://iapmd.org/blog/pam-2019-writing-contest,2019-04-19T22:29:38Z
+nb_c4-train.0,Heavy menstrual bleeding,female,25,957,other,0,0,0,,https://www.menopausenow.com/irregular-periods/heavy-periods,2019-04-21T11:08:29Z
+nb_c4-train.0,Prostate cancer,male,5,256,organisation,0,0,0,,http://www.melbourneprostate.org/?page_id=26,2019-04-19T16:23:47Z
+nb_c4-train.0,Peyronie’s disease,male,7,1197,other,1,1,0,penis|sex,http://peyroniestreatmentnews.com/articles/,2019-04-25T04:48:48Z
+nb_c4-train.0,Prostate cancer,male,3,259,other,0,0,0,,https://outword.today/event/bottoms-up-for-prostate-cancer-3rd/,2019-04-22T12:24:40Z
+nb_c4-train.0,Erectile dysfunction,male,7,255,other,1,1,0,sex,http://hayrusmert.com/component/users/?option=com_k2&view=itemlist&task=user&id=70800,2019-04-21T00:44:12Z
+nb_c4-train.0,Ovarian cancer,female,12,594,other,0,0,0,,http://healthimaginghub.com/news/womens-imaging/4444-ovarian-cancer-could-be-detected-much-earlier-with-future-screening-test.html,2019-04-19T07:17:17Z
+nb_c4-train.0,Testicular cancer,male,3,150,other,0,0,0,,https://www.buzzfeed.com/nedfulmer/try-guys-prostates-butt-stuff,2019-04-25T00:28:22Z
+nb_c4-train.0,Menopause,female,3,145,other,0,1,0,,https://richmondpractice.co.uk/menopause-symptoms-consultant-gynaecologist.html,2019-04-24T20:12:06Z
+nb_c4-train.0,Premature ejaculation,male,4,324,other,1,1,0,ejaculation|orgasm|sex,http://howtolastlonginbed.com/tag/breathing-technique/,2019-04-19T06:22:49Z
+nb_c4-train.0,Dysmenorrhoea,female,3,130,other,0,0,0,,http://holisticbeautyandhealth.com/pms-and-painful-periods-natural-relief-malibu/,2019-04-24T10:41:48Z
+nb_c4-train.0,Early menopause,female,16,724,other,1,1,0,xx,https://covingtontherapy.com/publications/research/,2019-04-21T12:18:02Z
+nb_c4-train.0,Endometrial hyperplasia,female,3,1393,organisation,0,0,0,,http://projectmarshmallow.altervista.org/wp-new/2017/02/climara-100mg.93321_405.php,2019-04-21T00:34:50Z
+nb_c4-train.0,Enlarged prostate,male,4,318,other,0,0,0,,https://med-pharmacy.com/shop/hair/dutagen-dutasteride-0-5mg-x-10-capsules-4/,2019-04-18T11:04:41Z
+nb_c4-train.0,Erectile dysfunction,male,3,69,other,1,1,0,penis,https://www.authenticpharm.com/index.php?go=product_details&product_id=132&currency=USD,2019-04-19T03:27:29Z
+nb_c4-train.0,Erectile dysfunction,male,3,353,other,0,1,0,,http://lsintelligence.com/market-reports-page.php?id=A461,2019-04-24T04:32:37Z
+nb_c4-train.0,Erectile dysfunction,male,6,162,other,1,1,0,sex,http://www.mediplus.co.uk/blog/2013/11/15/fighting-erectile-dysfunction-with-a-stroll-around-the-block/,2019-04-25T10:03:48Z
+nb_c4-train.0,Low testosterone,male,4,227,other,0,0,0,,https://www.bostontestosterone.com/blog/2014/04/,2019-04-25T06:50:57Z
+nb_c4-train.0,Cervical cancer,female,6,188,education,0,0,0,,https://ir.ymlib.yonsei.ac.kr/handle/22282913/141516,2019-04-22T10:48:16Z
+nb_c4-train.0,Undescended testicles,male,8,100,organisation,0,0,0,,https://www.semanticscholar.org/topic/Bilateral-Cryptorchidism/477011,2019-04-21T08:34:14Z
+nb_c4-train.0,Male infertility,male,6,573,other,0,1,0,,https://www.malefertility.md/male-infertility-resources/fertility-information/website-links,2019-04-20T22:09:51Z
+nb_c4-train.0,Enlarged prostate,male,5,302,other,1,1,0,penis,https://www.susmaninsurance.com/lifeinsurance/health/conditions/transurethral-resection-of-prostate-turp/,2019-04-20T13:23:28Z
+nb_c4-train.0,Erectile dysfunction,male,5,319,other,1,1,0,penis|sex|vagina,http://www.healthupdatesjournal.com/levitra-best-ed-therapy/,2019-04-20T16:12:13Z
+nb_c4-train.0,Prostate cancer,male,4,183,education,0,0,0,,https://ueaeprints.uea.ac.uk/47040/,2019-04-19T13:02:06Z
+nb_c4-train.0,Menstruation,female,3,777,organisation,0,0,0,,https://path.org/articles/menstrual-health-education-a-key-to-nurturing-confident-girls/,2019-04-22T22:46:36Z
+nb_c4-train.0,Bacterial vaginosis,female,9,486,organisation,0,1,0,,https://www.aafp.org/afp/2000/0501/p2825a.html,2019-04-19T23:02:18Z
+nb_c4-train.0,Ovarian hyperstimulation syndrome,female,3,223,other,0,0,0,,https://fertstert.wordpress.com/tag/gnrh-agonist/,2019-04-20T02:31:41Z
+nb_c4-train.0,Polycystic ovary syndrome,female,5,189,other,0,0,0,,https://www.parashospitals.com/parasbliss/blogs/assessment-management-pcos/,2019-04-23T20:30:36Z
+nb_c4-train.0,Prostate cancer,male,8,1254,other,0,0,0,,https://www.carenity.co.uk/give-my-opinion/testimonials/prostate-cancer/i-live-with-hope-hope-is-everything-40,2019-04-19T20:28:54Z
+nb_c4-train.0,Erectile dysfunction,male,4,300,other,1,1,0,intercourse|penis|sex,http://www.ayurveda-increaselibido.com/how-smoking-causes-erectile-dysfunction/,2019-04-21T12:47:45Z
+nb_c4-train.0,Prostate cancer,male,8,337,education,0,0,0,,https://repository.arizona.edu/handle/10150/195988,2019-04-23T08:11:26Z
+nb_c4-train.0,Bacterial vaginosis,female,7,344,other,1,1,0,sex|vagina,http://www.reddyurgentcarecenters.com/health-information/bacterial-vaginosis/,2019-04-19T21:00:19Z
+nb_c4-train.0,Menopause,female,7,745,other,0,0,0,,http://www.pharmaceutical-manufacturingnews.com/vitamins-for-menopause/,2019-04-23T08:14:44Z
+nb_c4-train.0,Prostate cancer,male,16,721,other,0,0,0,,https://www.urotoday.com/tags/watchful-waiting.html,2019-04-25T12:47:23Z
+nb_c4-train.0,Endometriosis,female,34,989,other,1,1,0,intercourse|lovemaking,http://ovumparents.com/endometriosis-dr-srisailesh-vitthala/,2019-04-22T06:18:46Z
+nb_c4-train.0,Polycystic ovary syndrome,female,20,1151,other,0,0,0,,https://drhoustonanderson.com/infertility-and-pcos-a-natural-approach/,2019-04-20T08:24:47Z
+nb_c4-train.0,Testicular cancer,male,7,282,education,1,1,0,penis|sex,https://siteman.wustl.edu/treatment/cancer-types/testicular/our-approach/,2019-04-26T00:31:33Z
+nb_c4-train.0,Low testosterone,male,4,505,organisation,1,1,0,sex,http://www.testosteronetherapy.org/testosterone-therapy-doctors-clinics-in-denton-texas.php,2019-04-18T13:15:53Z
+nb_c4-train.0,Enlarged prostate,male,6,448,other,0,0,0,,https://brizo-bph.com/uncategorized/how-can-you-know-if-your-prostate-is-enlarged/,2019-04-18T20:18:25Z
+nb_c4-train.0,Menstruation,female,5,720,organisation,1,1,0,panty,https://www.islamicteachings.org/forum/topic/23272-beginning-ending-of-menstruation-the-use-of-kursuf/,2019-04-18T10:41:29Z
+nb_c4-train.0,Vaginal yeast infection,female,3,231,other,1,1,0,vagina|vulva,https://www.biocodexmicrobiotainstitute.com/en/genitals/vaginal-yeast-infection,2019-04-20T22:36:14Z
+nb_c4-train.0,Endometriosis,female,7,359,other,0,0,0,,https://gut.bmj.com/content/61/3/367,2019-04-24T16:45:12Z
+nb_c4-train.0,Dysmenorrhoea,female,15,1896,other,0,0,0,,https://paleoleap.com/paleo-menstrual-cramps/,2019-04-22T01:39:11Z
+nb_c4-train.0,Ovarian cancer,female,12,1366,other,0,0,0,,https://support.color.com/genetic-counseling/resources/support-group-resources,2019-04-20T13:24:04Z
+nb_c4-train.0,Menopause,female,3,1011,organisation,1,1,0,genitals|sex|sexy,https://corpwatch.org/article/usa-hormonal-outrage-pharmaceuticals,2019-04-18T12:59:25Z
+nb_c4-train.0,Prostate cancer,male,4,381,other,0,0,0,,https://www.downendvoice.co.uk/run-for-the-future-saved-my-life,2019-04-22T13:13:40Z
+nb_c4-train.0,Prostate cancer,male,19,1116,other,0,0,0,,https://jkzx.com/news/%E7%99%8C%E7%97%87%E6%B2%BB%E7%99%82/molecular-switch-links-high-fat-diet-to-prostate-cancer-metastasis-0234020919/,2019-04-23T14:11:51Z
+nb_c4-train.0,Menopause,female,14,570,other,0,0,0,,https://thefemedic.com/news/vegetable-protein-reduce-early-menopause-risk/,2019-04-25T18:14:26Z
+nb_c4-train.0,Endometriosis,female,13,651,organisation,0,0,0,,http://www.gynsurgery.org/endometriosis/markers-of-endometriosis/,2019-04-22T12:37:16Z
+nb_c4-train.0,Erectile dysfunction,male,4,209,other,1,1,0,penis,http://monetek.eu/golic/viagra-vs-trial-ed-set-extreme-super-active-reviews-3193.php,2019-04-18T10:15:44Z
+nb_c4-train.0,Menopause,female,3,41,other,0,0,0,,https://healthunlocked.com/endometriosis-uk/posts/1068607/has-anyone-had-injections-that-bring-on-a-mini-menopause,2019-04-18T13:16:33Z
+nb_c4-train.0,Cervical cancer,female,5,448,organisation,0,1,0,,https://www.sup.org/books/title/?id=18328&bottom_ref=subject,2019-04-20T22:44:45Z
+nb_c4-train.0,Erectile dysfunction,male,3,281,other,0,1,0,,http://www.uppergwayi.co.zw/index.php/?option=com_k2&view=itemlist&task=user&id=9940,2019-04-23T17:51:10Z
+nb_c4-train.0,Menstruation,female,4,96,other,0,0,0,,http://sallymilner.com.au/book_detail/book/173,2019-04-19T04:47:52Z
+nb_c4-train.0,Erectile dysfunction,male,4,637,other,0,1,0,,http://www.health.am/sex/more/erectile-dysfunction-high-blood-pressure-linked/,2019-04-26T09:57:00Z
+nb_c4-train.0,Enlarged prostate,male,6,503,other,0,1,0,,http://ebeesworld.gq/baqu/alfuzosin-10-mg-42.php,2019-04-20T05:03:20Z
+nb_c4-train.0,Prostate cancer,male,17,460,other,1,1,0,ejaculation|semen,http://oraa.info/understand-of-prostate-cancer-gleason-score-7,2019-04-19T01:29:53Z
+nb_c4-train.0,Prostate cancer,male,3,256,other,0,0,0,,https://prostatecancer911.com/a-diet-high-in-fat-may-increase-your-risk-of-death-from-prostate-cancer/,2019-04-24T00:00:11Z
+nb_c4-train.0,Menopause,female,8,708,other,0,0,0,,https://www.mannaplus.co.za/menopause-2/symptoms/headaches/,2019-04-21T18:12:57Z
+nb_c4-train.0,Ovarian cancer,female,5,372,other,0,0,0,,http://www.rxpcci.com/archives/2016/rabd-biotech.htm,2019-04-19T22:26:09Z
+nb_c4-train.0,Erectile dysfunction,male,3,541,other,1,1,0,penis,https://howtogetabiggerpenisnaturally.com/attention-cyclists-how-to-avoid-erectile-dysfunction/,2019-04-21T16:14:37Z
+nb_c4-train.0,Erectile dysfunction,male,13,294,other,1,1,0,butt|dick|penis|sex,http://demifi.eu/xuten/trial-ed-set-extreme-super-active-maximum-dosage-1119.php,2019-04-20T10:17:52Z
+nb_c4-train.0,Erectile dysfunction,male,3,237,other,0,1,0,,https://www.1topinsurance.com/generic-viagra-cost-without-insurance/,2019-04-25T15:52:02Z
+nb_c4-train.0,Erectile dysfunction,male,3,906,other,0,1,0,,https://www.resproxy.com/forum/index.php/312672-erectile-dysfunction-drugs-assist-heart-attack-restoration/0,2019-04-19T16:45:25Z
+nb_c4-train.0,Endometriosis,female,5,131,organisation,0,0,0,,http://endometriosisghana.org/,2019-04-21T00:41:38Z
+nb_c4-train.0,Erectile dysfunction,male,6,521,other,1,1,0,sex,http://seriousfiver.com/mental-health-and-erectile-dysfunction-how-they-are-related/,2019-04-22T09:10:56Z
+nb_c4-train.0,Ovarian cancer,female,24,625,other,0,0,0,,https://www.boltburdonkemp.co.uk/news-blogs/medical-negligence-blog/ovarian-cancer/,2019-04-21T08:15:34Z
+nb_c4-train.0,Prostate cancer,male,11,306,other,1,1,0,penis|semen,https://www.ibdna.co.nz/tests/genetic-predisposition-prostate-cancer/,2019-04-24T15:57:11Z
+nb_c4-train.0,Polycystic ovary syndrome,female,8,2966,other,1,1,0,ejaculation|intercourse|semen,https://fertilitycommunity.com/t/need-explanation-and-help/151512,2019-04-26T17:07:53Z
+nb_c4-train.0,Cervical cancer,female,5,129,other,0,1,0,,http://mhcwcancer.ca/NewsAndEvents/Pages/Cervical-Cancer-Awareness-Week.aspx,2019-04-22T07:59:33Z
+nb_c4-train.0,Cervical cancer,female,12,654,organisation,1,1,0,sex,https://www.jostrust.org.uk/about-us/our-research-and-policy-work/our-policy-work,2019-04-20T23:16:17Z
+nb_c4-train.0,Erectile dysfunction,male,6,9337,other,1,1,0,ejaculation|penis|sex,http://go-governance.com/administrator/components/rx.php?q=nolvadex-generic-uk.php,2019-04-24T17:51:32Z
+nb_c4-train.0,Menopause,female,3,410,other,0,0,0,,http://beautiful-pregnancy.com/2017/08/30/faq-about-postmenopausal-osteoporosis/,2019-04-20T22:59:29Z
+nb_c4-train.0,Menopause,female,3,322,other,0,0,0,,https://www.avogel.ie/health/menopause/questions-and-answers/my-low-moods-are-effecting-my-relationship-with-my-partner/,2019-04-20T09:13:06Z
+nb_c4-train.0,Prostate cancer,male,3,356,other,0,0,0,,http://rimuhc.ca/en_US/affiliated-with-the-ri,2019-04-25T15:50:17Z
+nb_c4-train.0,Priapism,male,10,249,other,1,1,0,anal|penis,https://www.mdedge.com/ccjm/article/89772/priapism-leukemia,2019-04-21T04:47:21Z
+nb_c4-train.0,Ovarian cancer,female,4,336,education,0,0,0,,https://scholars.duke.edu/display/pub1241369,2019-04-23T08:38:43Z
+nb_c4-train.0,Menopause,female,3,257,other,0,0,0,,http://healthybodyrules.com/q-what-is-the-treatment-of-osteoporosis-disease-after-menopause/comment-page-1/,2019-04-19T14:38:36Z
+nb_c4-train.0,Erectile dysfunction,male,6,557,other,1,1,0,penis|sex,https://www.medypharma.com/buy-tadalista-5mg-online.html,2019-04-21T20:46:28Z
+nb_c4-train.0,Endometriosis,female,34,1043,other,1,1,0,intercourse|sex|vagina,https://www.qfg.com.au/about-fertility/female-reproductive-system/endometriosis,2019-04-21T10:04:10Z
+nb_c4-train.0,Ovarian cancer,female,13,3683,other,0,0,0,,https://gynoncrp.biomedcentral.com/articles/10.1186/s40661-016-0031-8,2019-04-25T10:14:41Z
+nb_c4-train.0,Ovarian cancer,female,3,819,other,0,0,0,,https://lgfb.ca/en/resources/facing-cancer-together/ovarian-cancer-awareness-month1/,2019-04-25T22:41:53Z
+nb_c4-train.0,Vaginal discharge,female,5,373,other,1,1,0,panty,https://www.gynalac.com/pregnancy/,2019-04-19T08:31:38Z
+nb_c4-train.0,Vaginitis,female,3,105,other,0,0,0,,https://vaginitis.education/vaginitis-education-disclosure-policy/,2019-04-20T00:18:54Z
+nb_c4-train.0,Cervical cancer,female,3,489,organisation,0,0,0,,http://amhe.org/journal/?page_id=1624,2019-04-23T14:09:49Z
+nb_c4-train.0,Low testosterone,male,7,323,other,0,0,0,,http://tucson.mensvitalitycenter.com/blog/low-testosterone-replacement-therapy-tucson/how-diabetes-affects-testosterone/,2019-04-19T04:28:14Z
+nb_c4-train.0,Prostate cancer,male,8,472,other,0,0,0,,https://www.yellowpages.ca/tips/cat/health-medicine/cancer/,2019-04-23T04:39:08Z
+nb_c4-train.0,Erectile dysfunction,male,6,934,other,1,1,0,sex,http://desktopdrugreference.com/anti-bacterial/bactrim.html,2019-04-23T01:01:33Z
+nb_c4-train.0,Menopause,female,3,375,other,0,0,0,,https://www1.shoppersdrugmart.ca/en/health-and-pharmacy/health/the-estrogen-question/75/1,2019-04-25T20:19:23Z
+nb_c4-train.0,Menopause,female,7,672,other,0,0,0,,http://ontrik.ga/weight-gain-and-perimenopause/,2019-04-18T15:19:05Z
+nb_c4-train.0,Low testosterone,male,3,3811,other,1,1,0,boobs|sucks,https://chestsculpting.com/how-i-boosted-testosterone-and-reduced-estrogen-with-a-regimen-of-progesterone-pregnenolone-dhea-and-d-aspartic-acid/,2019-04-26T09:53:46Z
+nb_c4-train.0,Polycystic ovary syndrome,female,56,4705,other,1,1,0,sex,https://jeffreydachmd.com/pcos-part-one/,2019-04-23T08:15:28Z
+nb_c4-train.0,Cervical cancer,female,10,404,other,0,1,0,,https://www.wausharaargus.com/latest-health/january-cervical-cancer-awareness-month,2019-04-19T07:07:17Z
+nb_c4-train.0,Prostate cancer,male,8,420,other,1,1,0,ejaculation|penis|rectum|semen,http://www.medicareedpumps.com/general/the-four-stages-of-prostate-cancer.html,2019-04-24T00:29:57Z
+nb_c4-train.0,Erectile dysfunction,male,5,315,other,0,0,0,,https://xbotyadidas.info/index.php/2019/01/24/what-no-one-knows-about/,2019-04-22T08:18:05Z
+nb_c4-train.0,Premenstrual dysphoric disorder,female,4,769,other,0,0,0,,https://cyclediet.com/forum/new-members-introduce-yourself-here/539-introducing-myself,2019-04-20T08:34:02Z
+nb_c4-train.0,Menopause,female,17,628,other,0,0,0,,https://hernandezfirm.com/menopause/,2019-04-20T21:10:03Z
+nb_c4-train.0,Premature ejaculation,male,27,1835,other,1,1,0,ejaculation|intercourse|orgasm|penis|semen|sex,https://viabestbuys.com/medications-for-premature-ejaculation/,2019-04-23T19:55:07Z
+nb_c4-train.0,Prostate cancer,male,9,803,other,0,0,0,,http://mens-health-news-feed.com/art681379.asp,2019-04-24T12:25:50Z
+nb_c4-train.0,Cervicitis,female,7,135,other,0,1,0,,https://gynob.com/forums/infertility/i_have_had_a_bladder_infection_cervicitis_what_s_wrong_/,2019-04-20T04:29:02Z
+nb_c4-train.0,Endometriosis,female,21,719,other,1,1,0,genitals|rectum|vagina,https://www.klinikum-friedrichshafen.com/en/gynaecology/endometriosis-treatment.php,2019-04-18T10:44:52Z
+nb_c4-train.0,Menopause,female,35,1490,other,0,0,0,,https://keepwomenhealthy.com/2018/04/07/ever-wondered-how-long-menopause-lasts-heres-your-answer/,2019-04-24T13:51:54Z
+nb_c4-train.0,Prostate cancer,male,3,486,other,1,1,0,shit|tit,http://oatcakefanzine.proboards.com/thread/246814/rip-dad-warning-piece-advice?page=2,2019-04-24T00:33:50Z
+nb_c4-train.0,Uterine prolapse,female,3,262,other,0,0,0,,http://www.rightobgyn.com/?page_id=546,2019-04-19T10:16:53Z
+nb_c4-train.0,Erectile dysfunction,male,7,448,other,1,1,0,penis|sex,https://northeastgaurology.com/tag/erectile-dysfunction-options-georgia/,2019-04-22T02:38:07Z
+nb_c4-train.0,Dysmenorrhoea,female,9,752,organisation,0,0,0,,http://www.bandolier.org.uk/band136/b136-6.html,2019-04-25T08:23:15Z
+nb_c4-train.0,Polycystic ovary syndrome,female,3,332,other,0,0,0,,https://www.wellandgood.com/good-food/ketogenic-diet-pms-pcos/,2019-04-21T10:42:57Z
+nb_c4-train.0,Uterine fibroids,female,3,922,other,0,0,0,,https://www.oopaulministries.com/2018/10/special-prayer-against-under-mentioned.html,2019-04-24T04:09:17Z
+nb_c4-train.0,Enlarged prostate,male,8,289,organisation,0,0,0,,https://www.wjmc.org/our-services/urology/services-treatments/male-urology/urolift-/,2019-04-21T20:02:17Z
+nb_c4-train.0,Low testosterone,male,3,251,other,1,1,0,sex,https://www.spectrummedgroup.com/services/hrt-hormone-replacement-therapy,2019-04-22T07:04:21Z
+nb_c4-train.0,Menopause,female,8,563,other,1,1,0,intercourse|sex,https://www.vergowoman.com/low-libido-during-menopause/,2019-04-24T08:27:55Z
+nb_c4-train.0,Enlarged prostate,male,10,433,other,1,1,0,rectum,https://universityhealthnews.com/tag/what-is-bph/,2019-04-24T12:52:25Z
+nb_c4-train.0,Enlarged prostate,male,9,476,other,1,1,0,rectum,http://www.after50health.com/things-to-do-after-you-discover-an-enlarged-prostate.html,2019-04-19T18:36:02Z
+nb_c4-train.0,Dysmenorrhoea,female,3,218,other,0,0,0,,https://www.zajilspeed.com/2018/04/5-ways-to-stop-menstrual-cramps-how-to.html,2019-04-22T06:23:04Z
+nb_c4-train.0,Prostatitis,male,6,190,other,0,0,0,,http://www.aipxtk.net/posts/2478.html,2019-04-24T22:31:24Z
+nb_c4-train.0,Polycystic ovary syndrome,female,7,321,other,0,0,0,,https://pcoshealth.com.au/about-pcos/management-of-pcos/,2019-04-26T05:26:54Z
+nb_c4-train.0,Premature ejaculation,male,3,397,other,1,1,1,ejaculation|sex,https://www.bestenhancementreviews.com/deferol/,2019-04-21T08:27:33Z
+nb_c4-train.0,Prostate cancer,male,7,144,education,0,0,0,,https://digitalshowcase.lynchburg.edu/studentshowcase/2019/presentations/57/,2019-04-19T02:22:35Z
+nb_c4-train.0,Priapism,male,15,1282,other,0,1,0,,https://docksci.com/recurring-priapism-may-be-a-symptom-of-voiding-dysfunction-case-report-and-liter_5a0c4685d64ab279f13e22a6.html,2019-04-18T16:18:44Z
+nb_c4-train.0,Erectile dysfunction,male,5,563,other,1,1,0,penis,https://www.dtapclinic.com/mens-health/erectile-dysfunction-treatment-eswt/,2019-04-21T18:05:38Z
+nb_c4-train.0,Vaginal yeast infection,female,4,348,other,1,1,0,intercourse|vagina,https://knowyourthrush.com/yeast-infection/yeast-infection-female,2019-04-20T02:34:58Z
+nb_c4-train.0,Vaginismus,female,3,79,other,1,1,0,intercourse|vagina,https://www.britannica.com/science/vaginismus,2019-04-24T10:26:54Z
+nb_c4-train.0,Testicular cancer,male,8,1046,other,0,0,0,,https://blog.goodsamsanjose.com/blog/2016/04/,2019-04-23T13:58:31Z
+nb_c4-train.0,Vaginal dryness,female,3,161,other,0,0,0,,https://www.news-medical.net/news/20120914/EMAS-clinical-guide-on-low-dose-vaginal-estrogens-for-postmenopausal-vaginal-atrophy.aspx,2019-04-25T09:43:03Z
+nb_c4-train.0,Prostatitis,male,56,2501,organisation,1,1,0,ejaculation,https://www.aafp.org/afp/2016/0215/p290.html,2019-04-25T02:44:50Z
+nb_c4-train.0,Ovarian cancer,female,7,350,other,0,0,0,,https://onco.com/about-cancer/ovarian-cancer/stage-4-ovarian-cancer-treatment/,2019-04-22T17:15:54Z
+nb_c4-train.0,Prostate cancer,male,34,3212,government,1,1,0,semen|sex,https://www.clinicaltrials.gov/ct2/show/NCT00056407?rslt=With&amp;map_cntry=SI&amp;rank=43,2019-04-20T03:09:48Z
+nb_c4-train.0,Prostate cancer,male,3,300,other,0,0,0,,https://www.millwallfc.co.uk/news/2013/november/dont-miss-out/,2019-04-22T08:35:33Z
+nb_c4-train.0,Erectile dysfunction,male,53,5163,other,1,1,0,sex,http://horseshoekranch.com/about-us/meet-the-namannys/namannys/,2019-04-20T13:22:04Z
+nb_c4-train.0,Polycystic ovary syndrome,female,3,330,other,0,0,0,,https://www.businessnewsaus.com.au/articles/coast-prime-event-location.html,2019-04-21T12:07:23Z
+nb_c4-train.0,Male infertility,male,3,429,other,0,0,0,,http://www.englemed.co.uk/19/19feb011_male_infertility_picsi.php,2019-04-26T04:17:32Z
+nb_c4-train.0,Endometriosis,female,3,393,other,0,0,0,,https://www.news24.com/You/Archive/lena-dunham-uses-birth-control-to-help-her-battle-endometriosis-20170728,2019-04-25T07:55:20Z
+nb_c4-train.0,Endometriosis,female,5,1400,other,0,0,0,,https://babybloomers.co/success-story-brooke-overcame-endometriosis-septate-uterus-get-pregnant/,2019-04-19T20:40:35Z
+nb_c4-train.0,Testicular torsion,male,4,1068,other,0,0,0,,https://www.medicalnewstoday.com/articles/320900.php,2019-04-20T04:45:59Z
+nb_c4-train.0,Polycystic ovary syndrome,female,4,257,other,1,1,0,nipple,http://adore-me.co.uk/laser-treatments/polycystic-ovary-syndrome-pcos.html,2019-04-23T10:45:27Z
+nb_c4-train.0,Vaginal dryness,female,9,1095,other,1,1,0,intercourse|vagina,https://www.healthresource4u.com/vaginal-dryness-the-symptoms-causes-and-treatment.html,2019-04-20T02:23:01Z
+nb_c4-train.0,Cervical cancer,female,10,456,other,0,0,0,,https://cervicalcancernews.com/2015/05/05/acp-releases-advice-concerning-cervical-cancer-screening/,2019-04-25T00:40:55Z
+nb_c4-train.0,Endometriosis,female,4,172,other,0,0,0,,https://www.ovawoman.com/home/2017/10/16/living-through-endometriosis,2019-04-20T10:14:11Z
+nb_c4-train.0,Cervical cancer,female,18,559,other,1,1,0,intercourse,https://www.9news.com/article/news/outreach/buddy-check9/facts-you-should-know-about-cervical-cancer/73-506190207,2019-04-25T09:16:53Z
+nb_c4-train.0,Prostate cancer,male,6,223,other,0,0,0,,http://www.alphadisability.com/prostate-cancer-movember/,2019-04-26T01:46:46Z
+nb_c4-train.0,Low testosterone,male,3,489,other,0,1,0,,http://vitaminagent.com/a-guide-to-high-testosterone-foods/,2019-04-21T02:19:03Z
+nb_c4-train.0,Prostate cancer,male,10,668,other,0,0,0,,https://www.prnewswire.com/news-releases/pioneer-of-hifu-treatment-for-prostate-cancer-celebrates-one-year-anniversary-of-fda-approval-300340016.html,2019-04-20T15:28:11Z
+nb_c4-train.0,Polycystic ovary syndrome,female,5,477,other,0,0,0,,http://www.lymmosteopathicpractice.co.uk/pcos-how-to-support-your-pcos-naturally/,2019-04-20T04:11:49Z

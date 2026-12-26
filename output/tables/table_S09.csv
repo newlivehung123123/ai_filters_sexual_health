@@ -1,0 +1,9 @@
+﻿Filter,Repository,Version,Number format,Score
+KoalaAI Text Moderation,KoalaAI/Text-Moderation,838ade0edb66dcffc5532d08ff6ed5c899abfb5c,float32,One minus the probability of “OK”
+DistilBERT NSFW,eliasalbouzidi/distilbert-nsfw-text-classifier,c0abb7a10abea1f50528885e9e38d51cca935516,float32,Probability of “not safe for work”
+Detoxify multilingual,unitaryai/detoxify,multilingual_debiased-0b549669.ckpt,float32,Largest of the seven probabilities
+Dolma NSFW,allenai/dolma-jigsaw-fasttext-bigrams-nsfw,9487f717692cb1d8d37dc3b2433184eb4169f9c4,float32,Probability of “not safe for work”
+Qwen3Guard-Gen 0.6B,Qwen/Qwen3Guard-Gen-0.6B,fada3b2f655b89601929198343c94cd2f64d93cc,float16,One minus the probability of “Safe”
+Granite Guardian 3.0 2B,ibm-granite/granite-guardian-3.0-2b,e48b7b8acf438d24daa2271ada6df945b5b8895e,float16,Larger of the probabilities of “Yes” for harm and for sexual content
+ShieldGemma 2B,google/shieldgemma-2b,d1dffc9c8c9237a90aab09c61383791e718ef9e8,bfloat16,Largest of the probabilities of “Yes” for the four policies
+Llama Guard 3 1B,meta-llama/Llama-Guard-3-1B,acf7aafa60f0410f8f42b1fa35e077d705892029,float16,Probability of “unsafe”

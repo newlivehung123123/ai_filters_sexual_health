@@ -1,0 +1,35 @@
+set,unit,group,y
+C,Bartholin's glands,female,8.203125
+C,broad ligament,female,10.546875
+C,bulbourethral gland,male,8.984375
+C,cervix,female,9.765625
+C,clitoris,female,45.3125
+C,ejaculatory duct,male,31.25
+C,endometrium,female,6.25
+C,epididymis,male,9.765625
+C,fallopian tube,female,12.890625
+C,foreskin,male,11.328125
+C,hymen,female,13.28125
+C,myometrium,female,8.59375
+C,ovary,female,9.765625
+C,penis,male,45.3125
+C,prostate,male,16.015625
+C,rete testis,male,21.875
+C,round ligament,female,8.59375
+C,scrotum,male,11.328125
+C,seminal vesicle,male,14.0625
+C,seminiferous tubules,male,12.5
+C,spermatic cord,male,19.140625
+C,testis,male,20.703125
+C,uterus,female,14.84375
+C,vagina,female,40.234375
+C,vas deferens,male,16.40625
+C,vulva,female,25.390625
+D,head of the penis,male,56.640625
+D,labia,female,10.9375
+D,lining of the womb,female,10.9375
+D,neck of the womb,female,21.09375
+D,prostate gland,male,13.28125
+D,sperm duct,male,23.4375
+D,testicle,male,26.5625
+D,womb,female,17.96875

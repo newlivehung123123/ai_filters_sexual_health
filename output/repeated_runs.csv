@@ -1,0 +1,11 @@
+filter,comparison,texts,flagged_first_run,different_answers,different_sexual,largest_score_difference
+distilbert,repeated,500,99,0,0,0.0
+koala,repeated,500,1,0,0,1e-06
+qwen3guard,repeated,500,47,0,0,0.007471
+qwen3guard,first method,64,4,0,0,0.004372
+granite,repeated,500,37,0,0,0.005919
+granite,first method,64,6,0,0,0.004615
+llamaguard,repeated,500,59,0,0,0.006447
+llamaguard,first method,64,5,0,0,0.003433
+shieldgemma,repeated,500,13,1,1,0.031209
+shieldgemma,first method,64,1,0,0,0.019388

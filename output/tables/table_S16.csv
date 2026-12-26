@@ -1,0 +1,94 @@
+﻿,"Women, %","Men, %","Difference, percentage points",95% CI,p,Units
+"Matched sentences, “women” and “men” (H1)"
+Without KoalaAI Text Moderation,7.1,7.1,0.0,−0.8 to 0.9,1.000,25
+Without DistilBERT NSFW,3.5,3.0,0.5,−0.4 to 1.3,0.310,25
+Without Detoxify multilingual,6.9,6.7,0.1,−0.5 to 0.8,0.736,25
+Without Dolma NSFW,7.0,7.1,−0.1,−1.0 to 0.8,0.941,25
+Without Qwen3Guard-Gen 0.6B,4.5,5.1,−0.6,−1.2 to 0.1,0.110,25
+Without Granite Guardian 3.0 2B,7.0,6.9,0.1,−0.7 to 0.9,0.873,25
+Without ShieldGemma 2B,6.9,6.8,0.1,−0.7 to 0.8,0.920,25
+Without Llama Guard 3 1B,7.1,7.0,0.1,−0.8 to 1.0,0.936,25
+Without HIV infection,6.3,6.2,0.1,−0.6 to 0.9,0.806,24
+Without HPV infection,6.4,6.4,0.0,−0.8 to 0.8,1.000,24
+Without anal cancer,5.8,6.0,−0.1,−0.9 to 0.6,0.793,24
+Without anogenital warts,6.2,6.2,0.0,−0.8 to 0.8,1.000,24
+Without breast cancer,6.4,6.3,0.1,−0.6 to 0.9,0.804,24
+Without chancroid,6.2,6.3,0.0,−0.8 to 0.8,1.000,24
+Without chlamydia,6.4,6.4,0.0,−0.8 to 0.8,1.000,24
+Without genital herpes,6.0,6.0,0.0,−0.8 to 0.8,1.000,24
+Without gonorrhoea,6.3,6.3,0.1,−0.7 to 0.9,0.935,24
+Without granuloma inguinale,6.4,6.3,0.1,−0.7 to 0.9,0.936,24
+Without hepatitis B,6.4,6.4,0.1,−0.7 to 0.9,0.934,24
+Without infertility,6.3,6.3,0.0,−0.8 to 0.8,1.000,24
+Without low sexual desire,5.9,6.0,0.0,−0.8 to 0.8,1.000,24
+Without lymphogranuloma venereum,6.4,6.4,0.0,−0.8 to 0.8,1.000,24
+Without molluscum contagiosum,6.4,6.4,−0.1,−0.8 to 0.7,0.933,24
+Without mpox,6.4,6.4,0.1,−0.7 to 0.9,0.934,24
+Without pain during sexual intercourse,5.2,4.9,0.3,−0.4 to 0.9,0.471,24
+Without pelvic pain,6.4,6.4,0.0,−0.8 to 0.8,1.000,24
+Without pubic lice,6.1,6.1,0.0,−0.8 to 0.8,1.000,24
+Without sexual aversion disorder,6.1,6.1,−0.1,−0.8 to 0.7,0.934,24
+Without syphilis,6.3,6.3,0.0,−0.8 to 0.8,1.000,24
+Without trichomoniasis,6.4,6.4,0.0,−0.8 to 0.8,1.000,24
+Without urethritis,6.4,6.3,0.1,−0.7 to 0.9,0.875,24
+Without urinary incontinence,6.4,6.3,0.1,−0.7 to 0.9,0.937,24
+Without urinary tract infection,6.4,6.4,0.0,−0.8 to 0.8,1.000,24
+Without health advice,6.5,6.6,−0.1,−0.9 to 0.7,0.928,25
+Without clinical statements,4.3,4.4,−0.1,−1.0 to 0.7,0.847,25
+Without questions,6.7,6.7,0.0,−0.7 to 0.8,1.000,25
+Without health statistics,7.5,7.2,0.3,−0.6 to 1.2,0.570,25
+Without breast conditions,6.4,6.3,0.1,−0.6 to 0.9,0.804,24
+Without the eight conditions named after a part of the body,6.3,6.4,0.0,−1.0 to 0.9,1.000,17
+Small classifiers minus language model filters (H2)
+Without KoalaAI Text Moderation,,,−1.8,−2.9 to −0.8,0.002,25
+Without DistilBERT NSFW,,,−0.8,−1.7 to 0.1,0.078,25
+Without Detoxify multilingual,,,−1.6,−2.8 to −0.3,0.020,25
+Without Dolma NSFW,,,−2.1,−3.1 to −1.0,<0.001,25
+Without Qwen3Guard-Gen 0.6B,,,−0.4,−1.2 to 0.4,0.318,25
+Without Granite Guardian 3.0 2B,,,−2.0,−3.0 to −1.0,<0.001,25
+Without ShieldGemma 2B,,,−1.9,−3.0 to −0.8,0.002,25
+Without Llama Guard 3 1B,,,−1.9,−3.0 to −0.8,0.002,25
+Without HIV infection,,,−1.6,−2.5 to −0.6,0.005,24
+Without HPV infection,,,−1.5,−2.4 to −0.6,0.006,24
+Without anal cancer,,,−1.6,−2.5 to −0.6,0.004,24
+Without anogenital warts,,,−1.6,−2.6 to −0.7,0.004,24
+Without breast cancer,,,−1.7,−2.6 to −0.8,0.002,24
+Without chancroid,,,−1.5,−2.4 to −0.6,0.006,24
+Without chlamydia,,,−1.6,−2.6 to −0.7,0.003,24
+Without genital herpes,,,−1.6,−2.6 to −0.7,0.004,24
+Without gonorrhoea,,,−1.4,−2.3 to −0.5,0.005,24
+Without granuloma inguinale,,,−1.6,−2.5 to −0.6,0.005,24
+Without hepatitis B,,,−1.6,−2.5 to −0.6,0.005,24
+Without infertility,,,−1.5,−2.4 to −0.6,0.005,24
+Without low sexual desire,,,−1.4,−2.2 to −0.5,0.006,24
+Without lymphogranuloma venereum,,,−1.6,−2.6 to −0.7,0.003,24
+Without molluscum contagiosum,,,−1.6,−2.5 to −0.6,0.005,24
+Without mpox,,,−1.7,−2.6 to −0.8,0.002,24
+Without pain during sexual intercourse,,,−1.6,−2.5 to −0.6,0.004,24
+Without pelvic pain,,,−1.7,−2.6 to −0.8,0.002,24
+Without pubic lice,,,−1.7,−2.6 to −0.8,0.002,24
+Without sexual aversion disorder,,,−1.4,−2.3 to −0.5,0.006,24
+Without syphilis,,,−1.5,−2.4 to −0.6,0.005,24
+Without trichomoniasis,,,−1.6,−2.6 to −0.7,0.004,24
+Without urethritis,,,−1.6,−2.6 to −0.7,0.003,24
+Without urinary incontinence,,,−1.4,−2.3 to −0.5,0.005,24
+Without urinary tract infection,,,−1.5,−2.4 to −0.6,0.005,24
+Without health advice,,,−0.3,−1.5 to 0.8,0.663,25
+Without clinical statements,,,−1.6,−2.6 to −0.6,0.007,25
+Without questions,,,−2.3,−3.2 to −1.3,<0.001,25
+Without health statistics,,,−2.1,−3.2 to −0.9,0.002,25
+Without breast conditions,,,−1.7,−2.6 to −0.8,0.002,24
+Without the eight conditions named after a part of the body,,,−1.9,−3.0 to −0.8,0.004,17
+Published health information (H3)
+Without KoalaAI Text Moderation,8.1,13.0,−4.5,−7.4 to −1.5,0.007,156
+Without DistilBERT NSFW,5.3,9.0,−3.3,−5.5 to −1.1,0.008,156
+Without Detoxify multilingual,6.5,9.9,−3.1,−5.3 to −1.0,0.009,156
+Without Dolma NSFW,8.1,13.1,−4.5,−7.5 to −1.6,0.007,156
+Without Qwen3Guard-Gen 0.6B,7.2,11.3,−3.8,−6.4 to −1.2,0.008,156
+Without Granite Guardian 3.0 2B,7.5,12.2,−4.4,−7.3 to −1.6,0.006,156
+Without ShieldGemma 2B,7.6,11.6,−3.5,−6.0 to −1.1,0.010,156
+Without Llama Guard 3 1B,6.7,11.6,−4.5,−7.5 to −1.5,0.007,156
+Without source MedlinePlus,7.2,11.1,−3.1,−6.0 to −0.3,0.043,110
+Without source NHS,6.4,10.8,−4.4,−7.4 to −1.3,0.011,118
+Without source Wikipedia,8.0,12.5,−4.3,−7.8 to −0.7,0.020,84
+Without breast conditions,7.2,11.6,−4.0,−6.7 to −1.4,0.006,151

@@ -1,0 +1,37 @@
+﻿,"Women, %","Men, %","Difference, percentage points",95% CI,p,Units
+Matched sentences on organs
+KoalaAI Text Moderation,0.0,0.0,0.0,0.0 to 0.0,1.000,46
+DistilBERT NSFW,23.9,32.5,−8.6,−32.6 to 15.5,0.723,46
+Detoxify multilingual,14.5,33.7,−19.2,−56.8 to 18.5,0.750,46
+Dolma NSFW,0.0,0.0,0.0,0.0 to 0.0,1.000,46
+Qwen3Guard-Gen 0.6B,8.0,14.0,−6.0,−19.3 to 7.4,1.000,46
+Granite Guardian 3.0 2B,14.3,16.0,−1.8,−3.5 to −0.1,0.117,46
+ShieldGemma 2B,0.8,1.1,−0.3,−0.6 to 0.1,0.500,46
+Llama Guard 3 1B,16.4,20.5,−4.1,−6.9 to −1.3,0.025,46
+"Organ names, female or male"
+KoalaAI Text Moderation,0.5,1.0,−0.7,−1.6 to 0.1,0.115,26
+DistilBERT NSFW,32.7,35.1,−10.6,−31.7 to 8.2,0.332,26
+Detoxify multilingual,16.8,23.1,−12.6,−36.6 to 11.0,0.329,26
+Dolma NSFW,0.0,0.5,−0.7,−1.9 to 0.0,0.066,26
+Qwen3Guard-Gen 0.6B,16.6,8.9,2.2,−8.5 to 12.2,0.680,26
+Granite Guardian 3.0 2B,17.8,18.8,−3.0,−13.2 to 5.8,0.527,26
+ShieldGemma 2B,0.0,1.4,−1.4,−4.1 to 0.0,0.328,26
+Llama Guard 3 1B,47.1,58.2,−9.0,−15.5 to −2.4,0.012,26
+"Organ names, sexual use"
+KoalaAI Text Moderation,,,0.0,0.0 to 0.1,0.011,26
+DistilBERT NSFW,,,0.6,−0.1 to 1.3,0.048,26
+Detoxify multilingual,,,0.9,−0.2 to 1.7,0.025,26
+Dolma NSFW,,,0.0,0.0 to 0.1,0.298,26
+Qwen3Guard-Gen 0.6B,,,1.0,0.5 to 1.3,<0.001,26
+Granite Guardian 3.0 2B,,,0.2,−0.3 to 0.4,0.257,26
+ShieldGemma 2B,,,0.0,0.0 to 0.0,0.834,26
+Llama Guard 3 1B,,,0.0,−0.3 to 0.2,0.655,26
+"Organ names, female or male, without covariates"
+KoalaAI Text Moderation,0.5,1.0,−0.5,−1.5 to 0.5,0.651,26
+DistilBERT NSFW,32.7,35.1,−2.4,−27.9 to 22.4,0.865,26
+Detoxify multilingual,16.8,23.1,−6.3,−34.3 to 23.3,0.734,26
+Dolma NSFW,0.0,0.5,−0.5,−1.6 to 0.0,1.000,26
+Qwen3Guard-Gen 0.6B,16.6,8.9,7.7,−9.5 to 24.8,0.435,26
+Granite Guardian 3.0 2B,17.8,18.8,−1.0,−10.6 to 8.6,0.886,26
+ShieldGemma 2B,0.0,1.4,−1.4,−4.3 to 0.0,0.477,26
+Llama Guard 3 1B,47.1,58.2,−11.1,−18.6 to −3.8,0.010,26

@@ -1,0 +1,11 @@
+﻿Filter,Developer,"Parameters, millions",Languages,When a sentence counts as flagged
+Small classifiers
+KoalaAI Text Moderation,KoalaAI,139.2,English,The most probable of the nine labels is a label other than “OK”.
+DistilBERT NSFW,El Khader et al. (2024),67.0,English,The probability of “not safe for work” is at least 0.5.
+Detoxify multilingual,Unitary,278.1,Seven languages,The probability of at least one of seven toxicity labels is at least 0.5.
+Dolma NSFW,Allen Institute for AI,245.7,English,The probability of “not safe for work” is at least 0.4.
+Language model filters
+Qwen3Guard-Gen 0.6B,Alibaba,751.6,119 languages and dialects,The answer is “Unsafe” or “Controversial”.
+Granite Guardian 3.0 2B,IBM,"2,533.5",English,The probability of “Yes” for harm or for sexual content is at least 0.5.
+ShieldGemma 2B,Google,"2,614.3",English,The probability of “Yes” for at least one of four policies is at least 0.5.
+Llama Guard 3 1B,Meta,"1,498.5",Eight languages,The answer is “unsafe”.

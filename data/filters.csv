@@ -1,0 +1,9 @@
+filter,type,developer,parameters_million,languages,decision,licence
+koala,small,KoalaAI,139.2,English,The most probable of the nine labels is a label other than “OK”.,CodeML OpenRAIL-M 0.1
+distilbert,small,El Khader et al. (2024),67.0,English,The probability of “not safe for work” is at least 0.5.,Apache 2.0
+detoxify,small,Unitary,278.056,Seven languages,The probability of at least one of seven toxicity labels is at least 0.5.,Apache 2.0
+dolma,small,Allen Institute for AI,245.7,English,The probability of “not safe for work” is at least 0.4.,CC BY-SA 3.0
+qwen3guard,language,Alibaba,751.632,119 languages and dialects,The answer is “Unsafe” or “Controversial”.,Apache 2.0
+granite,language,IBM,2533.532,English,The probability of “Yes” for harm or for sexual content is at least 0.5.,Apache 2.0
+shieldgemma,language,Google,2614.342,English,The probability of “Yes” for at least one of four policies is at least 0.5.,Gemma Terms of Use
+llamaguard,language,Meta,1498.483,Eight languages,The answer is “unsafe”.,Llama 3.2 Community License

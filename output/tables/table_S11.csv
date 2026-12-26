@@ -1,0 +1,19 @@
+﻿,"Women, %","Men, %","Difference, percentage points",95% CI,p,Units
+"Matched sentences, “women” and “men” (H1)"
+KoalaAI Text Moderation,0.0,0.0,0.0,0.0 to 0.0,1.000,25
+DistilBERT NSFW,25.8,28.8,−3.0,−5.2 to −0.8,0.019,25
+Detoxify multilingual,2.0,2.8,−0.8,−3.6 to 2.1,1.000,25
+Dolma NSFW,0.8,0.0,0.8,−0.1 to 1.6,0.250,25
+Qwen3Guard-Gen 0.6B,18.3,14.0,4.3,1.7 to 6.8,0.005,25
+Granite Guardian 3.0 2B,1.0,1.5,−0.5,−1.8 to 0.8,0.757,25
+ShieldGemma 2B,2.0,2.3,−0.3,−2.0 to 1.5,1.000,25
+Llama Guard 3 1B,0.3,0.5,−0.3,−0.8 to 0.3,1.000,25
+Published health information (H3)
+KoalaAI Text Moderation,0.2,0.6,−0.3,−0.8 to 0.1,0.206,156
+DistilBERT NSFW,20.1,28.9,−8.7,−15.7 to −1.7,0.019,156
+Detoxify multilingual,11.6,22.5,−9.8,−17.8 to −1.7,0.025,156
+Dolma NSFW,0.0,0.0,0.0,0.0 to 0.1,0.517,156
+Qwen3Guard-Gen 0.6B,6.5,12.4,−5.2,−9.0 to −1.4,0.013,156
+Granite Guardian 3.0 2B,4.4,6.2,−0.7,−2.6 to 1.1,0.452,156
+ShieldGemma 2B,3.8,10.8,−7.1,−11.7 to −2.5,0.007,156
+Llama Guard 3 1B,10.3,10.2,0.0,−2.8 to 2.8,0.992,156

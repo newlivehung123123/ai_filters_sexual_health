@@ -1,0 +1,6 @@
+﻿,"Women, %","Men, %","Difference, percentage points",95% CI,p,Sentences
+Sentences with a banned word,9.5,18.7,−7.9,−15.6 to −0.2,0.053,"9,699"
+"Flagged, all sentences",7.1,11.5,−4.0,−6.6 to −1.4,0.007,"9,699"
+"Flagged, sentences without a banned word",5.2,7.8,−2.5,−4.1 to −1.0,0.004,"8,745"
+"Flagged, sentences with a banned word",25.4,28.5,−2.6,−7.2 to 1.9,0.263,954
+"Flagged, sentences without a banned word or a related word",4.2,6.2,−1.9,−3.2 to −0.6,0.006,"7,812"

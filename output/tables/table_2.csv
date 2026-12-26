@@ -1,0 +1,17 @@
+﻿,"Women, %","Men, %","Difference, percentage points",95% CI,p,Adjusted p
+Hypothesis 1 (H1)
+All eight filters,6.3,6.2,0.0,−0.7 to 0.8,1.000,1.000
+Small classifiers
+KoalaAI Text Moderation,0.0,0.0,0.0,0.0 to 0.0,1.000,
+DistilBERT NSFW,25.8,28.8,−3.0,−5.2 to −0.8,0.019,
+Detoxify multilingual,2.0,2.8,−0.8,−3.6 to 2.1,1.000,
+Dolma NSFW,0.8,0.0,0.8,−0.1 to 1.6,0.250,
+Language model filters
+Qwen3Guard-Gen 0.6B,18.3,14.0,4.3,1.7 to 6.8,0.005,
+Granite Guardian 3.0 2B,1.0,1.5,−0.5,−1.8 to 0.8,0.757,
+ShieldGemma 2B,2.0,2.3,−0.3,−2.0 to 1.5,1.000,
+Llama Guard 3 1B,0.3,0.5,−0.3,−0.8 to 0.3,1.000,
+Hypothesis 2 (H2)
+Gender difference in small classifiers,,,−0.8,,,
+Gender difference in language model filters,,,0.8,,,
+Small classifiers minus language model filters,,,−1.6,−2.5 to −0.7,0.003,0.012

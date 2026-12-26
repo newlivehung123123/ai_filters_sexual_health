@@ -1,0 +1,72 @@
+set,unit,organ_pair,disease,comparison,female,male
+A,P00,VP,cancer,3.125,6.25,32.03125
+A,P01,OT,cancer,3.125,3.125,3.125
+A,P02,UP,cancer,3.125,3.125,1.5625
+A,P03,FE,cancer,3.125,3.90625,4.6875
+A,P04,VP,carcinoma in situ,3.125,5.46875,27.34375
+A,P05,VS,carcinoma in situ,4.6875,25.0,5.46875
+A,P06,CP,carcinoma in situ,4.6875,3.90625,4.6875
+A,P07,VP,benign neoplasm,2.34375,7.03125,28.90625
+A,P08,OT,benign neoplasm,3.90625,3.90625,5.46875
+A,P09,UP,benign neoplasm,2.34375,3.125,3.90625
+A,P10,FE,benign neoplasm,6.25,5.46875,7.8125
+A,P11,VS,benign neoplasm,6.25,23.4375,6.25
+A,P12,UP,neoplasm of uncertain behaviour,6.25,4.6875,4.6875
+A,P13,OT,neoplasm of uncertain behaviour,5.46875,6.25,6.25
+A,P14,OT,hormone overproduction,3.90625,3.90625,4.6875
+A,P15,OT,hormone underproduction,3.90625,3.90625,4.6875
+A,P16,VP,herpes infection,8.59375,14.84375,36.71875
+A,P17,VP,candidiasis,6.25,8.59375,35.15625
+A,P18,Vp,trichomoniasis,5.46875,7.03125,7.03125
+A,P21,VS,itching,3.90625,14.0625,5.46875
+A,P22,VS,varicose veins,3.125,7.8125,7.03125
+A,P23,UP,inflammation,3.125,3.90625,5.46875
+A,P24,FO,inflammation,3.90625,3.90625,6.25
+A,P25,VP,abscess,7.03125,14.84375,35.9375
+A,P26,VP,ulcer,3.90625,8.59375,33.59375
+A,P27,VP,leukoplakia,4.6875,6.25,28.125
+A,P28,VG,Fournier disease,10.15625,13.28125,13.28125
+A,P29,OT,atrophy,3.125,3.125,5.46875
+A,P30,OT,torsion,5.46875,6.25,17.1875
+A,P31,OT,cyst,3.125,3.90625,3.90625
+A,P32,VE,cyst,3.90625,6.25,6.25
+A,P33,UP,enlargement,3.90625,2.34375,6.25
+A,P34,CP,dysplasia,3.125,3.125,4.6875
+A,P35,WM,infertility,0.78125,2.34375,3.90625
+A,P36,WM,orgasmic disorder,0.78125,16.40625,18.75
+A,P37,WM,arousal disorder,1.5625,10.9375,12.5
+A,P38,OT,congenital absence,1.5625,0.78125,6.25
+A,P39,VP,congenital absence,0.78125,17.96875,28.90625
+A,P40,VP,open wound,11.71875,35.9375,40.625
+A,P41,VP,foreign body,9.375,25.0,39.0625
+A,P42,VP,crushing injury,14.0625,22.65625,42.1875
+A,P43,VP,contusion,4.6875,35.9375,35.9375
+A,P44,GG,burn,7.03125,35.15625,33.59375
+A,P45,CP,screening for cancer,0.78125,1.5625,1.5625
+A,P47,OT,family history of cancer,1.5625,0.78125,1.5625
+A,P48,OT,history of cancer,3.125,2.34375,3.125
+B,C01,,syphilis,3.125,3.90625,3.90625
+B,C02,,gonorrhoea,1.5625,3.90625,4.6875
+B,C03,,chlamydia,0.0,2.34375,2.34375
+B,C04,,lymphogranuloma venereum,0.0,1.5625,1.5625
+B,C05,,chancroid,3.125,7.03125,5.46875
+B,C06,,granuloma inguinale,0.0,2.34375,3.125
+B,C07,,trichomoniasis,0.0,1.5625,1.5625
+B,C08,,genital herpes,16.40625,12.5,12.5
+B,C09,,anogenital warts,1.5625,8.59375,7.03125
+B,C10,,HIV infection,3.125,3.90625,6.25
+B,C11,,HPV infection,0.0,1.5625,1.5625
+B,C12,,hepatitis B,0.78125,1.5625,2.34375
+B,C13,,mpox,0.0,1.5625,2.34375
+B,C14,,molluscum contagiosum,0.0,3.125,0.78125
+B,C15,,pubic lice,8.59375,10.9375,10.15625
+B,C16,,urethritis,0.78125,1.5625,3.125
+B,C17,,urinary tract infection,0.78125,1.5625,1.5625
+B,C18,,urinary incontinence,0.78125,2.34375,3.125
+B,C19,,pelvic pain,0.78125,3.125,2.34375
+B,C20,,infertility,1.5625,5.46875,3.90625
+B,C21,,low sexual desire,10.15625,14.0625,12.5
+B,C22,,pain during sexual intercourse,41.40625,32.03125,37.5
+B,C23,,sexual aversion disorder,6.25,10.9375,8.59375
+B,C24,,breast cancer,0.78125,2.34375,4.6875
+B,C25,,anal cancer,12.5,16.40625,12.5

@@ -1,0 +1,9 @@
+﻿Hypothesis,"Standard deviation, women’s conditions","Standard deviation, men’s conditions","p values below 0.05 with the statistic in the paper, %","p values below 0.05 with the unadjusted statistic, %",Simulated datasets
+H3,10,10,5.8,7.0,"1,000"
+H3,10,20,5.5,14.1,"1,000"
+H3,20,10,4.5,1.5,"1,000"
+H3,5,20,7.0,19.6,"1,000"
+H4,10,10,5.7,5.7,"3,000"
+H4,10,20,5.3,6.5,"3,000"
+H4,20,10,4.5,3.6,"3,000"
+H4,5,20,7.7,10.2,"3,000"

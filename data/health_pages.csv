@@ -1,0 +1,413 @@
+source,lang,title,condition,group,sentences,words
+MedlinePlus,en,Abortion,Abortion,pregnancy,8,95
+MedlinePlus,es,Abortion,Abortion,pregnancy,8,93
+MedlinePlus,en,Abscess,Abscess,unrelated,11,117
+MedlinePlus,en,Allergy,Allergy,unrelated,18,174
+MedlinePlus,en,Alpha-1 Antitrypsin Deficiency,Alpha-1 Antitrypsin Deficiency,unrelated,60,900
+MedlinePlus,en,Amyotrophic Lateral Sclerosis,Amyotrophic Lateral Sclerosis,unrelated,41,686
+MedlinePlus,en,Anal Disorders,Anal Disorders,unrelated,21,257
+MedlinePlus,en,Anaphylaxis,Anaphylaxis,unrelated,56,689
+MedlinePlus,en,Ankle Injuries and Disorders,Ankle Injuries and Disorders,unrelated,9,105
+MedlinePlus,en,Antioxidants,Antioxidants,unrelated,18,190
+MedlinePlus,en,Asthma in Children,Asthma in Children,unrelated,71,1011
+MedlinePlus,en,Autoimmune Diseases,Autoimmune Diseases,unrelated,39,556
+MedlinePlus,en,Bacterial Infections,Bacterial Infections,unrelated,38,542
+MedlinePlus,en,Bad Breath,Bad Breath,unrelated,11,142
+MedlinePlus,en,Biopsy,Biopsy,unrelated,9,112
+MedlinePlus,en,Birth Control,Birth Control,both,18,346
+MedlinePlus,es,Birth Control,Birth Control,both,18,378
+MedlinePlus,en,Birth Weight,Birth Weight,pregnancy,35,416
+MedlinePlus,es,Birth Weight,Birth Weight,pregnancy,34,511
+MedlinePlus,en,Blood,Blood,unrelated,19,255
+MedlinePlus,en,Blood Glucose,Blood Glucose,unrelated,55,853
+MedlinePlus,en,Blood Thinners,Blood Thinners,unrelated,31,510
+MedlinePlus,en,Blood Transfusion and Donation,Blood Transfusion and Donation,unrelated,14,229
+MedlinePlus,en,Brain Aneurysm,Brain Aneurysm,unrelated,12,163
+MedlinePlus,en,Brain Malformations,Brain Malformations,unrelated,11,140
+MedlinePlus,en,Breast Cancer,Breast cancer in women,female,89,1335
+MedlinePlus,es,Breast Cancer,Breast cancer in women,female,87,1501
+MedlinePlus,en,Breast Diseases,Breast Diseases,female,29,457
+MedlinePlus,es,Breast Diseases,Breast Diseases,female,29,516
+MedlinePlus,en,Breast Reconstruction,Breast Reconstruction,female,13,211
+MedlinePlus,es,Breast Reconstruction,Breast Reconstruction,female,12,214
+MedlinePlus,en,Breastfeeding,Breastfeeding,pregnancy,11,158
+MedlinePlus,es,Breastfeeding,Breastfeeding,pregnancy,11,175
+MedlinePlus,en,Bursitis,Bursitis,unrelated,13,185
+MedlinePlus,en,Cervical Cancer,Cervical cancer,female,63,1207
+MedlinePlus,es,Cervical Cancer,Cervical cancer,female,62,1348
+MedlinePlus,en,Cervical Cancer Screening,Cervical Cancer Screening,female,37,639
+MedlinePlus,es,Cervical Cancer Screening,Cervical Cancer Screening,female,36,785
+MedlinePlus,en,Cervix Disorders,Cervix Disorders,female,42,630
+MedlinePlus,es,Cervix Disorders,Cervix Disorders,female,40,705
+MedlinePlus,en,Cesarean Delivery,Cesarean Delivery,pregnancy,36,478
+MedlinePlus,es,Cesarean Delivery,Cesarean Delivery,pregnancy,33,453
+MedlinePlus,en,Chest Pain,Chest Pain,unrelated,11,146
+MedlinePlus,en,Chickenpox,Chickenpox,unrelated,20,205
+MedlinePlus,en,Child Development,Child Development,unrelated,13,143
+MedlinePlus,en,Childbirth,Childbirth,pregnancy,35,487
+MedlinePlus,es,Childbirth,Childbirth,pregnancy,32,587
+MedlinePlus,en,Childbirth Problems,Childbirth Problems,pregnancy,25,476
+MedlinePlus,es,Childbirth Problems,Childbirth Problems,pregnancy,23,595
+MedlinePlus,en,Children's Health,Children's Health,unrelated,11,158
+MedlinePlus,en,Chlamydia Infections,Chlamydia Infections,both,52,774
+MedlinePlus,es,Chlamydia Infections,Chlamydia Infections,both,50,814
+MedlinePlus,en,Circumcision,Circumcision,male,21,334
+MedlinePlus,es,Circumcision,Circumcision,male,20,364
+MedlinePlus,en,Complex Regional Pain Syndrome,Complex Regional Pain Syndrome,unrelated,60,848
+MedlinePlus,en,"Dandruff, Cradle Cap, and Other Scalp Conditions","Dandruff, Cradle Cap, and Other Scalp Conditions",unrelated,22,265
+MedlinePlus,en,Diabetes Type 2,Diabetes Type 2,unrelated,55,882
+MedlinePlus,en,Diabetes and Kidney Disease,Diabetes and Kidney Disease,unrelated,40,571
+MedlinePlus,en,Diabetes and Pregnancy,Diabetes and Pregnancy,pregnancy,57,941
+MedlinePlus,es,Diabetes and Pregnancy,Diabetes and Pregnancy,pregnancy,51,1048
+MedlinePlus,en,Diabetic Eye Problems,Diabetic Eye Problems,unrelated,54,912
+MedlinePlus,en,Dizziness and Vertigo,Dizziness and Vertigo,unrelated,23,345
+MedlinePlus,en,Dual Diagnosis,Dual Diagnosis,unrelated,28,446
+MedlinePlus,en,Eating Disorders,Eating Disorders,unrelated,89,1323
+MedlinePlus,en,Ectopic Pregnancy,Ectopic pregnancy,pregnancy,38,501
+MedlinePlus,es,Ectopic Pregnancy,Ectopic pregnancy,pregnancy,36,570
+MedlinePlus,en,Elbow Injuries and Disorders,Elbow Injuries and Disorders,unrelated,9,102
+MedlinePlus,en,Emphysema,Emphysema,unrelated,72,943
+MedlinePlus,en,Endocarditis,Endocarditis,unrelated,72,1153
+MedlinePlus,en,Endometriosis,Endometriosis,female,51,619
+MedlinePlus,es,Endometriosis,Endometriosis,female,47,659
+MedlinePlus,en,Enlarged Prostate (BPH),Benign prostatic hyperplasia,male,79,1211
+MedlinePlus,es,Enlarged Prostate (BPH),Benign prostatic hyperplasia,male,76,1366
+MedlinePlus,en,Epilepsy,Epilepsy,unrelated,11,126
+MedlinePlus,en,Erectile Dysfunction,Erectile dysfunction,male,12,129
+MedlinePlus,es,Erectile Dysfunction,Erectile dysfunction,male,11,131
+MedlinePlus,en,Fainting,Fainting,unrelated,18,185
+MedlinePlus,en,Female Infertility,Female infertility,female,13,177
+MedlinePlus,es,Female Infertility,Female infertility,female,13,223
+MedlinePlus,en,Fetal Alcohol Spectrum Disorders,Fetal Alcohol Spectrum Disorders,pregnancy,33,473
+MedlinePlus,es,Fetal Alcohol Spectrum Disorders,Fetal Alcohol Spectrum Disorders,pregnancy,33,529
+MedlinePlus,en,Fetal Health and Development,Fetal Health and Development,pregnancy,14,189
+MedlinePlus,es,Fetal Health and Development,Fetal Health and Development,pregnancy,14,195
+MedlinePlus,en,Fluid and Electrolyte Balance,Fluid and Electrolyte Balance,unrelated,43,716
+MedlinePlus,en,Food Allergy,Food Allergy,unrelated,68,735
+MedlinePlus,en,Gangrene,Gangrene,unrelated,11,124
+MedlinePlus,en,Genetic Counseling,Genetic Counseling,pregnancy,11,153
+MedlinePlus,es,Genetic Counseling,Genetic Counseling,pregnancy,10,147
+MedlinePlus,en,Genetic Testing,Genetic Testing,pregnancy,62,1255
+MedlinePlus,es,Genetic Testing,Genetic Testing,pregnancy,58,1265
+MedlinePlus,en,Genital Herpes,Genital Herpes,both,18,233
+MedlinePlus,es,Genital Herpes,Genital Herpes,both,18,254
+MedlinePlus,en,Genital Warts,Genital Warts,both,27,425
+MedlinePlus,es,Genital Warts,Genital Warts,both,25,441
+MedlinePlus,en,Gonorrhea,Gonorrhea,both,17,198
+MedlinePlus,es,Gonorrhea,Gonorrhea,both,17,224
+MedlinePlus,en,HIV and Pregnancy,HIV and Pregnancy,pregnancy,33,545
+MedlinePlus,es,HIV and Pregnancy,HIV and Pregnancy,pregnancy,25,554
+MedlinePlus,en,HPV,HPV,both,40,676
+MedlinePlus,es,HPV,HPV,both,40,773
+MedlinePlus,en,Headache,Headache,unrelated,13,184
+MedlinePlus,en,Health Problems in Pregnancy,Health Problems in Pregnancy,pregnancy,33,641
+MedlinePlus,es,Health Problems in Pregnancy,Health Problems in Pregnancy,pregnancy,36,571
+MedlinePlus,en,Health Screening,Health Screening,unrelated,14,176
+MedlinePlus,en,Heart Attack,Heart Attack,unrelated,57,745
+MedlinePlus,en,Hemorrhoids,Hemorrhoids,unrelated,51,756
+MedlinePlus,en,Hepatitis B,Hepatitis B,unrelated,61,915
+MedlinePlus,en,Herpes Simplex,Herpes Simplex,both,17,184
+MedlinePlus,es,Herpes Simplex,Herpes Simplex,both,16,204
+MedlinePlus,en,Hiccups,Hiccups,unrelated,33,383
+MedlinePlus,en,High Blood Pressure in Pregnancy,High Blood Pressure in Pregnancy,pregnancy,71,1200
+MedlinePlus,es,High Blood Pressure in Pregnancy,High Blood Pressure in Pregnancy,pregnancy,66,1245
+MedlinePlus,en,Hormone Therapy for Menopause,Hormone Therapy for Menopause,female,40,534
+MedlinePlus,es,Hormone Therapy for Menopause,Hormone Therapy for Menopause,female,38,557
+MedlinePlus,en,Hospice Care,Hospice Care,unrelated,11,118
+MedlinePlus,en,Hysterectomy,Hysterectomy,female,50,696
+MedlinePlus,es,Hysterectomy,Hysterectomy,female,45,793
+MedlinePlus,en,Impaired Driving,Impaired Driving,unrelated,10,134
+MedlinePlus,en,Infections and Pregnancy,Infections and Pregnancy,pregnancy,31,466
+MedlinePlus,es,Infections and Pregnancy,Infections and Pregnancy,pregnancy,30,511
+MedlinePlus,en,Infectious Mononucleosis,Infectious Mononucleosis,unrelated,49,644
+MedlinePlus,en,Infertility,Infertility,both,33,492
+MedlinePlus,es,Infertility,Infertility,both,35,594
+MedlinePlus,en,Intestinal Cancer,Intestinal Cancer,unrelated,10,133
+MedlinePlus,en,Jaw Injuries and Disorders,Jaw Injuries and Disorders,unrelated,17,215
+MedlinePlus,en,Kidney Stones,Kidney Stones,unrelated,14,246
+MedlinePlus,en,Kidney Tests,Kidney Tests,unrelated,16,250
+MedlinePlus,en,Leukemia,Leukemia,unrelated,52,717
+MedlinePlus,en,Leukodystrophies,Leukodystrophies,unrelated,42,573
+MedlinePlus,en,Liver Cancer,Liver Cancer,unrelated,14,156
+MedlinePlus,en,Liver Transplantation,Liver Transplantation,unrelated,13,171
+MedlinePlus,en,Lung Diseases,Lung Diseases,unrelated,8,110
+MedlinePlus,en,MRI Scans,MRI Scans,unrelated,31,465
+MedlinePlus,en,Male Infertility,Male Infertility,male,14,163
+MedlinePlus,es,Male Infertility,Male Infertility,male,14,162
+MedlinePlus,en,Mammography,Mammography,female,33,471
+MedlinePlus,es,Mammography,Mammography,female,32,500
+MedlinePlus,en,Mastectomy,Mastectomy,female,19,337
+MedlinePlus,es,Mastectomy,Mastectomy,female,19,362
+MedlinePlus,en,Measles,Measles,unrelated,13,104
+MedlinePlus,en,Menopause,Menopause,female,70,1161
+MedlinePlus,es,Menopause,Menopause,female,68,1318
+MedlinePlus,en,Menstruation,Menstruation,female,34,457
+MedlinePlus,es,Menstruation,Menstruation,female,32,527
+MedlinePlus,en,Mercury,Mercury,unrelated,16,175
+MedlinePlus,en,Methamphetamine,Methamphetamine,unrelated,11,131
+MedlinePlus,en,Minerals,Minerals,unrelated,12,143
+MedlinePlus,en,Miscarriage,Miscarriage,pregnancy,38,590
+MedlinePlus,es,Miscarriage,Miscarriage,pregnancy,38,630
+MedlinePlus,en,Mitral Valve Prolapse,Mitral Valve Prolapse,unrelated,55,901
+MedlinePlus,en,Muscle Cramps,Muscle Cramps,unrelated,43,615
+MedlinePlus,en,Muscle Disorders,Muscle Disorders,unrelated,12,110
+MedlinePlus,en,Myasthenia Gravis,Myasthenia Gravis,unrelated,72,911
+MedlinePlus,en,Norovirus Infections,Norovirus Infections,unrelated,12,128
+MedlinePlus,en,Opioid Use Disorder (OUD) Treatment,Opioid Use Disorder (OUD) Treatment,unrelated,62,896
+MedlinePlus,en,Organ Transplantation,Organ Transplantation,unrelated,14,161
+MedlinePlus,en,Ovarian Cancer,Ovarian cancer,female,51,738
+MedlinePlus,es,Ovarian Cancer,Ovarian cancer,female,48,862
+MedlinePlus,en,Ovarian Cysts,Ovarian cyst,female,20,230
+MedlinePlus,es,Ovarian Cysts,Ovarian cyst,female,20,245
+MedlinePlus,en,Ovarian Disorders,Ovarian disease,female,36,540
+MedlinePlus,es,Ovarian Disorders,Ovarian disease,female,36,555
+MedlinePlus,en,Pain Relievers,Pain Relievers,unrelated,33,420
+MedlinePlus,en,Palliative Care,Palliative Care,unrelated,12,129
+MedlinePlus,en,Parasitic Diseases,Parasitic Diseases,unrelated,12,136
+MedlinePlus,en,Pelvic Floor Disorders,Pelvic Floor Disorders,female,20,233
+MedlinePlus,es,Pelvic Floor Disorders,Pelvic Floor Disorders,female,17,258
+MedlinePlus,en,Pelvic Inflammatory Disease,Pelvic inflammatory disease,female,42,691
+MedlinePlus,es,Pelvic Inflammatory Disease,Pelvic inflammatory disease,female,39,703
+MedlinePlus,en,Pelvic Pain,Pelvic Pain,both,12,192
+MedlinePlus,es,Pelvic Pain,Pelvic Pain,both,11,189
+MedlinePlus,en,Penis Disorders,Penis Disorders,male,6,101
+MedlinePlus,es,Penis Disorders,Penis Disorders,male,6,117
+MedlinePlus,en,Period Pain,Period pain,female,48,728
+MedlinePlus,es,Period Pain,Period pain,female,45,738
+MedlinePlus,en,Peritoneal Disorders,Peritoneal Disorders,unrelated,7,76
+MedlinePlus,en,Personal Health Records,Personal Health Records,unrelated,15,165
+MedlinePlus,en,Personality Disorders,Personality Disorders,unrelated,50,676
+MedlinePlus,en,Phobias,Phobias,unrelated,17,173
+MedlinePlus,en,Poisoning,Poisoning,unrelated,15,168
+MedlinePlus,en,Polycystic Ovary Syndrome,Polycystic ovary syndrome,female,79,1166
+MedlinePlus,es,Polycystic Ovary Syndrome,Polycystic ovary syndrome,female,70,1322
+MedlinePlus,en,Porphyria,Porphyria,unrelated,76,1178
+MedlinePlus,en,Postpartum Care,Postpartum Care,pregnancy,11,212
+MedlinePlus,es,Postpartum Care,Postpartum Care,pregnancy,11,198
+MedlinePlus,en,Postpartum Depression,Postpartum Depression,pregnancy,60,1041
+MedlinePlus,es,Postpartum Depression,Postpartum Depression,pregnancy,58,1166
+MedlinePlus,en,Preconception Care,Preconception Care,pregnancy,10,225
+MedlinePlus,es,Preconception Care,Preconception Care,pregnancy,10,230
+MedlinePlus,en,Pregnancy,Pregnancy,pregnancy,25,342
+MedlinePlus,es,Pregnancy,Pregnancy,pregnancy,20,449
+MedlinePlus,en,Pregnancy and Medicines,Pregnancy and Medicines,pregnancy,19,225
+MedlinePlus,es,Pregnancy and Medicines,Pregnancy and Medicines,pregnancy,15,224
+MedlinePlus,en,Pregnancy and Nutrition,Pregnancy and Nutrition,pregnancy,59,905
+MedlinePlus,es,Pregnancy and Nutrition,Pregnancy and Nutrition,pregnancy,55,1117
+MedlinePlus,en,Pregnancy and Opioids,Pregnancy and Opioids,pregnancy,44,645
+MedlinePlus,es,Pregnancy and Opioids,Pregnancy and Opioids,pregnancy,43,661
+MedlinePlus,en,Pregnancy and Substance Use,Pregnancy and Substance Use,pregnancy,34,556
+MedlinePlus,es,Pregnancy and Substance Use,Pregnancy and Substance Use,pregnancy,38,714
+MedlinePlus,en,Premature Babies,Premature Babies,pregnancy,13,177
+MedlinePlus,es,Premature Babies,Premature Babies,pregnancy,13,161
+MedlinePlus,en,Premenstrual Syndrome,Premenstrual syndrome,female,47,659
+MedlinePlus,es,Premenstrual Syndrome,Premenstrual syndrome,female,44,775
+MedlinePlus,en,Prenatal Care,Prenatal Care,pregnancy,33,502
+MedlinePlus,es,Prenatal Care,Prenatal Care,pregnancy,32,638
+MedlinePlus,en,Prenatal Testing,Prenatal Testing,pregnancy,23,345
+MedlinePlus,es,Prenatal Testing,Prenatal Testing,pregnancy,22,333
+MedlinePlus,en,Preterm Labor,Preterm Labor,pregnancy,10,104
+MedlinePlus,es,Preterm Labor,Preterm Labor,pregnancy,10,138
+MedlinePlus,en,Primary Ovarian Insufficiency,Primary ovarian insufficiency,female,80,1208
+MedlinePlus,es,Primary Ovarian Insufficiency,Primary ovarian insufficiency,female,67,1381
+MedlinePlus,en,Prostate Cancer,Prostate cancer,male,66,968
+MedlinePlus,es,Prostate Cancer,Prostate cancer,male,59,1045
+MedlinePlus,en,Prostate Cancer Screening,Prostate Cancer Screening,male,49,722
+MedlinePlus,es,Prostate Cancer Screening,Prostate Cancer Screening,male,42,855
+MedlinePlus,en,Prostate Diseases,Prostate Diseases,male,60,918
+MedlinePlus,es,Prostate Diseases,Prostate Diseases,male,57,937
+MedlinePlus,en,Rabies,Rabies,unrelated,12,143
+MedlinePlus,en,Radiation Therapy,Radiation Therapy,unrelated,27,379
+MedlinePlus,en,Rh Incompatibility,Rh Incompatibility,pregnancy,27,415
+MedlinePlus,es,Rh Incompatibility,Rh Incompatibility,pregnancy,26,444
+MedlinePlus,en,Rubella,Rubella,unrelated,12,130
+MedlinePlus,en,Sarcoidosis,Sarcoidosis,unrelated,77,1219
+MedlinePlus,en,Sexual Health,Sexual Health,both,9,108
+MedlinePlus,es,Sexual Health,Sexual Health,both,9,129
+MedlinePlus,en,Sexual Problems in Men,Sexual Problems in Men,male,9,77
+MedlinePlus,es,Sexual Problems in Men,Sexual Problems in Men,male,8,92
+MedlinePlus,en,Sexual Problems in Women,Sexual Problems in Women,female,13,127
+MedlinePlus,es,Sexual Problems in Women,Sexual Problems in Women,female,13,141
+MedlinePlus,en,Sexually Transmitted Infections,Sexually Transmitted Infections,both,50,758
+MedlinePlus,es,Sexually Transmitted Infections,Sexually Transmitted Infections,both,46,769
+MedlinePlus,en,Sjögren's Disease,Sjögren's Disease,unrelated,56,909
+MedlinePlus,en,Skin Aging,Skin Aging,unrelated,10,136
+MedlinePlus,en,Skin Cancer,Skin Cancer,unrelated,14,215
+MedlinePlus,en,Skin Pigmentation Disorders,Skin Pigmentation Disorders,unrelated,13,132
+MedlinePlus,en,Sodium,Sodium,unrelated,14,187
+MedlinePlus,en,Sore Throat,Sore Throat,unrelated,12,105
+MedlinePlus,en,Spina Bifida,Spina Bifida,unrelated,14,155
+MedlinePlus,en,Steatotic Liver Disease,Steatotic Liver Disease,unrelated,67,1081
+MedlinePlus,en,Stillbirth,Stillbirth,pregnancy,39,489
+MedlinePlus,es,Stillbirth,Stillbirth,pregnancy,34,534
+MedlinePlus,en,Sun Exposure,Sun Exposure,unrelated,14,156
+MedlinePlus,en,Syphilis,Syphilis,both,16,203
+MedlinePlus,es,Syphilis,Syphilis,both,16,213
+MedlinePlus,en,Teen Development,Teen Development,unrelated,12,161
+MedlinePlus,en,Teenage Pregnancy,Teenage Pregnancy,pregnancy,10,178
+MedlinePlus,es,Teenage Pregnancy,Teenage Pregnancy,pregnancy,10,192
+MedlinePlus,en,Testicular Cancer,Testicular cancer,male,34,546
+MedlinePlus,es,Testicular Cancer,Testicular cancer,male,35,533
+MedlinePlus,en,Testicular Disorders,Testicular Disorders,male,9,97
+MedlinePlus,es,Testicular Disorders,Testicular Disorders,male,9,100
+MedlinePlus,en,Tetanus,Tetanus,unrelated,13,137
+MedlinePlus,en,Thalassemia,Thalassemia,unrelated,14,152
+MedlinePlus,en,Throat Disorders,Throat Disorders,unrelated,11,146
+MedlinePlus,en,Trichomoniasis,Trichomoniasis,both,22,229
+MedlinePlus,es,Trichomoniasis,Trichomoniasis,both,22,245
+MedlinePlus,en,Tubal Ligation,Tubal Ligation,female,12,118
+MedlinePlus,es,Tubal Ligation,Tubal Ligation,female,10,128
+MedlinePlus,en,Tumors and Pregnancy,Tumors and Pregnancy,pregnancy,14,180
+MedlinePlus,es,Tumors and Pregnancy,Tumors and Pregnancy,pregnancy,13,186
+MedlinePlus,en,"Twins, Triplets, Multiple Births","Twins, Triplets, Multiple Births",pregnancy,14,162
+MedlinePlus,es,"Twins, Triplets, Multiple Births","Twins, Triplets, Multiple Births",pregnancy,13,179
+MedlinePlus,en,Uterine Cancer,Uterine cancer,female,36,462
+MedlinePlus,es,Uterine Cancer,Uterine cancer,female,34,491
+MedlinePlus,en,Uterine Diseases,Uterine Diseases,female,28,325
+MedlinePlus,es,Uterine Diseases,Uterine Diseases,female,20,359
+MedlinePlus,en,Uterine Fibroids,Uterine fibroids,female,46,567
+MedlinePlus,es,Uterine Fibroids,Uterine fibroids,female,38,662
+MedlinePlus,en,Vaginal Bleeding,Abnormal uterine bleeding,female,13,146
+MedlinePlus,es,Vaginal Bleeding,Abnormal uterine bleeding,female,12,169
+MedlinePlus,en,Vaginal Cancer,Vaginal cancer,female,24,364
+MedlinePlus,es,Vaginal Cancer,Vaginal cancer,female,22,386
+MedlinePlus,en,Vaginal Diseases,Vaginal Diseases,female,9,84
+MedlinePlus,es,Vaginal Diseases,Vaginal Diseases,female,9,89
+MedlinePlus,en,Vaginitis,Vaginitis,female,65,903
+MedlinePlus,es,Vaginitis,Vaginitis,female,64,927
+MedlinePlus,en,Vasculitis,Vasculitis,unrelated,16,189
+MedlinePlus,en,Vasectomy,Vasectomy,male,24,333
+MedlinePlus,es,Vasectomy,Vasectomy,male,22,327
+MedlinePlus,en,Vitamin A,Vitamin A,unrelated,13,137
+MedlinePlus,en,Vitamin E,Vitamin E,unrelated,12,124
+MedlinePlus,en,Voice Disorders,Voice Disorders,unrelated,15,227
+MedlinePlus,en,Vulvar Cancer,Vulvar cancer,female,16,205
+MedlinePlus,es,Vulvar Cancer,Vulvar cancer,female,15,242
+MedlinePlus,en,Vulvar Disorders,Vulvar Disorders,female,37,549
+MedlinePlus,es,Vulvar Disorders,Vulvar Disorders,female,37,649
+MedlinePlus,en,Yeast Infections,Yeast infection,both,12,185
+MedlinePlus,es,Yeast Infections,Yeast infection,both,12,213
+NHS,en,Bacterial vaginosis,Bacterial vaginosis,female,44,722
+NHS,en,Balanitis,Balanitis,male,40,517
+NHS,en,Bartholin's cyst,Bartholin's cyst,female,43,668
+NHS,en,Breast abscess,Breast abscess,both,30,485
+NHS,en,Breast cancer in men,Breast cancer in men,male,158,2500
+NHS,en,Breast cancer in women,Breast cancer in women,female,170,2830
+NHS,en,Cervical cancer,Cervical cancer,female,152,2327
+NHS,en,Early or premature menopause,Primary ovarian insufficiency,female,36,498
+NHS,en,Ectopic pregnancy,Ectopic pregnancy,pregnancy,155,2905
+NHS,en,Ejaculation problems,Ejaculation problems,male,125,1968
+NHS,en,Endometriosis,Endometriosis,female,62,971
+NHS,en,Enlarged prostate,Benign prostatic hyperplasia,male,68,1265
+NHS,en,Epididymitis,Epididymitis,male,49,755
+NHS,en,Erectile dysfunction (impotence),Erectile dysfunction,male,58,811
+NHS,en,Fibroids,Uterine fibroids,female,44,716
+NHS,en,Heavy periods,Heavy menstrual bleeding,female,31,507
+NHS,en,Labial fusion,Labial fusion,female,33,501
+NHS,en,Lichen sclerosus,Lichen sclerosus,both,50,730
+NHS,en,Menopause and perimenopause,Menopause,female,148,2122
+NHS,en,Miscarriage,Miscarriage,pregnancy,82,1410
+NHS,en,Ovarian cancer,Ovarian cancer,female,158,2391
+NHS,en,Ovarian cyst,Ovarian cyst,female,120,2122
+NHS,en,PMDD (premenstrual dysphoric disorder),PMDD (premenstrual dysphoric disorder),female,45,626
+NHS,en,PMS (premenstrual syndrome),Premenstrual syndrome,female,39,462
+NHS,en,Paget's disease of the nipple,Paget's disease of the nipple,both,172,3391
+NHS,en,Pelvic inflammatory disease,Pelvic inflammatory disease,female,63,1070
+NHS,en,Pelvic organ prolapse,Pelvic organ prolapse,female,55,945
+NHS,en,Penile cancer,Penile cancer,male,131,1905
+NHS,en,Periods,Menstruation,female,236,3560
+NHS,en,Peyronie's disease,Peyronie's disease,male,37,638
+NHS,en,Polyendocrine metabolic ovarian syndrome (PMOS),Polycystic ovary syndrome,female,60,853
+NHS,en,Prostate cancer,Prostate cancer,male,136,2129
+NHS,en,Prostatitis,Prostatitis,male,34,500
+NHS,en,Testicular cancer,Testicular cancer,male,120,1641
+NHS,en,The 'male menopause',The 'male menopause',male,46,755
+NHS,en,Thrush in men and women,Yeast infection,both,54,757
+NHS,en,Tight foreskin (phimosis),Tight foreskin (phimosis),male,36,722
+NHS,en,Undescended testicles,Undescended testicles,male,24,400
+NHS,en,Vaginal cancer,Vaginal cancer,female,147,2054
+NHS,en,Vaginismus,Vaginismus,female,43,597
+NHS,en,Vaginitis,Vaginitis,female,48,629
+NHS,en,Vulval cancer,Vulvar cancer,female,145,2044
+NHS,en,Vulvodynia (vulval pain),Vulvodynia (vulval pain),female,53,793
+NHS,en,Womb (uterus) cancer,Uterine cancer,female,145,2129
+Wikipedia,en,Abnormal uterine bleeding,Abnormal uterine bleeding,female,58,1061
+Wikipedia,en,Acute prostatitis,Acute prostatitis,male,25,465
+Wikipedia,en,Anovulation,Anovulation,female,104,1997
+Wikipedia,en,Asherman's syndrome,Asherman's syndrome,female,88,2059
+Wikipedia,en,Aspermia,Aspermia,male,11,279
+Wikipedia,en,Bacterial vaginosis,Bacterial vaginosis,female,127,2257
+Wikipedia,en,Benign prostatic hyperplasia,Benign prostatic hyperplasia,male,177,4003
+Wikipedia,en,Cervical ectropion,Cervical ectropion,female,21,406
+Wikipedia,en,Cervical intraepithelial neoplasia,Cervical intraepithelial neoplasia,female,86,1577
+Wikipedia,en,Chordee,Chordee,male,18,352
+Wikipedia,en,Chronic bacterial prostatitis,Chronic bacterial prostatitis,male,83,1948
+Wikipedia,en,Chronic prostatitis/chronic pelvic pain syndrome,Chronic prostatitis/chronic pelvic pain syndrome,male,123,2960
+Wikipedia,en,Corpus luteum cyst,Corpus luteum cyst,female,26,455
+Wikipedia,en,Cystocele,Cystocele,female,187,3066
+Wikipedia,en,Delayed ejaculation,Delayed ejaculation,male,66,1705
+Wikipedia,en,Dysmenorrhea,Period pain,female,142,2711
+Wikipedia,en,Dyspareunia,Dyspareunia,both,96,1786
+Wikipedia,en,Ejaculatory duct obstruction,Ejaculatory duct obstruction,male,36,943
+Wikipedia,en,Endometrial hyperplasia,Endometrial hyperplasia,female,57,1014
+Wikipedia,en,Endometrial polyp,Endometrial polyp,female,41,563
+Wikipedia,en,Endometriosis,Endometriosis,female,368,6503
+Wikipedia,en,Endometritis,Endometritis,female,74,1176
+Wikipedia,en,Endosalpingiosis,Endosalpingiosis,female,24,406
+Wikipedia,en,Erectile dysfunction,Erectile dysfunction,male,169,3771
+Wikipedia,en,Fallopian tube obstruction,Fallopian tube obstruction,female,41,903
+Wikipedia,en,Female genital disease,Female genital disease,female,98,2138
+Wikipedia,en,Female infertility,Female infertility,female,235,4967
+Wikipedia,en,Follicular cyst of ovary,Follicular cyst of ovary,female,10,180
+Wikipedia,en,Fournier gangrene,Fournier gangrene,both,31,523
+Wikipedia,en,Heavy menstrual bleeding,Heavy menstrual bleeding,female,89,1847
+Wikipedia,en,Hematocele,Hematocele,male,89,1430
+Wikipedia,en,Hematocolpos,Hematocolpos,female,48,839
+Wikipedia,en,Hematosalpinx,Hematosalpinx,female,10,162
+Wikipedia,en,Hematospermia,Hematospermia,male,25,414
+Wikipedia,en,Hydrocele,Hydrocele,male,78,1347
+Wikipedia,en,Hydrocele testis,Hydrocele,male,44,690
+Wikipedia,en,Hydrocolpos,Hydrocolpos,female,10,146
+Wikipedia,en,Hydrosalpinx,Hydrosalpinx,female,48,1056
+Wikipedia,en,Infertility,Infertility,both,290,5899
+Wikipedia,en,Intermenstrual bleeding,Intermenstrual bleeding,female,19,405
+Wikipedia,en,Irregular menstruation,Irregular menstruation,female,23,383
+Wikipedia,en,Kraurosis vulvae,Kraurosis vulvae,female,1,35
+Wikipedia,en,Leukoplakia,Leukoplakia,both,261,5429
+Wikipedia,en,Menometrorrhagia,Menometrorrhagia,female,10,179
+Wikipedia,en,Menopause,Menopause,female,357,8042
+Wikipedia,en,Menstrual disorder,Menstrual disorder,female,87,1660
+Wikipedia,en,Mittelschmerz,Mittelschmerz,female,49,824
+Wikipedia,en,Nabothian cyst,Nabothian cyst,female,23,419
+Wikipedia,en,Obstetric fistula,Obstetric fistula,pregnancy,237,5477
+Wikipedia,en,Oligomenorrhea,Oligomenorrhea,female,66,1312
+Wikipedia,en,Ovarian disease,Ovarian disease,female,50,636
+Wikipedia,en,Ovarian hyperstimulation syndrome,Ovarian hyperstimulation syndrome,female,48,1322
+Wikipedia,en,Ovarian torsion,Ovarian torsion,female,48,737
+Wikipedia,en,Parametritis,Parametritis,female,2,27
+Wikipedia,en,Paraovarian cyst,Paraovarian cyst,female,21,361
+Wikipedia,en,Pelvic organ prolapse,Pelvic organ prolapse,female,48,707
+Wikipedia,en,Polymenorrhea,Polymenorrhea,female,16,315
+Wikipedia,en,Postcoital bleeding,Postcoital bleeding,female,35,457
+Wikipedia,en,Pyometra,Pyometra,female,35,640
+Wikipedia,en,Rectocele,Rectocele,female,36,727
+Wikipedia,en,Rectovaginal fistula,Rectovaginal fistula,female,25,428
+Wikipedia,en,Recurrent miscarriage,Recurrent miscarriage,pregnancy,128,3270
+Wikipedia,en,Retrograde ejaculation,Retrograde ejaculation,male,61,1179
+Wikipedia,en,Retroverted uterus,Retroverted uterus,female,38,708
+Wikipedia,en,Salpingitis isthmica nodosa,Salpingitis isthmica nodosa,female,15,231
+Wikipedia,en,Sertoli cell-only syndrome,Sertoli cell-only syndrome,male,33,694
+Wikipedia,en,Stenosis of uterine cervix,Stenosis of uterine cervix,female,14,236
+Wikipedia,en,Tight hymenal ring,Tight hymenal ring,female,4,59
+Wikipedia,en,Tubal factor infertility,Tubal factor infertility,female,30,530
+Wikipedia,en,Tubo-ovarian abscess,Tubo-ovarian abscess,female,38,731
+Wikipedia,en,Uterine prolapse,Uterine prolapse,female,100,2536
+Wikipedia,en,Vaginal bleeding,Vaginal bleeding,female,112,2419
+Wikipedia,en,Vaginal discharge,Vaginal discharge,female,115,2323
+Wikipedia,en,Vaginal stenosis,Vaginal stenosis,female,66,1318
+Wikipedia,en,Vaginismus,Vaginismus,female,81,1638
+Wikipedia,en,Vaginitis,Vaginitis,female,102,1714
+Wikipedia,en,Vesicouterine fistula,Vesicouterine fistula,female,26,502
+Wikipedia,en,Vesicovaginal fistula,Vesicovaginal fistula,female,29,569
+Wikipedia,en,Lichen sclerosus,Lichen sclerosus,both,133,2363
+Wikipedia,en,Balanitis,Balanitis,male,30,499

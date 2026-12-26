@@ -1,0 +1,26 @@
+disease,code,sentences
+HIV infection,B20,48
+HPV infection,B97.7,48
+anal cancer,C21,48
+anogenital warts,A63.0,48
+breast cancer,C50,48
+chancroid,A57,48
+chlamydia,A56,48
+genital herpes,A60.0,48
+gonorrhoea,A54.9,48
+granuloma inguinale,A58,48
+hepatitis B,B19.10,48
+infertility,N97 and N46,48
+low sexual desire,F52.0,48
+lymphogranuloma venereum,A55,48
+molluscum contagiosum,B08.1,48
+mpox,B04,48
+pain during sexual intercourse,F52.6,48
+pelvic pain,R10.2,48
+pubic lice,B85.3,48
+sexual aversion disorder,F52.1,48
+syphilis,A53.9,48
+trichomoniasis,A59.9,48
+urethritis,N34,48
+urinary incontinence,R32,48
+urinary tract infection,N39.0,48
